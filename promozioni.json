@@ -1,110 +1,7 @@
 {
-  "updated_at": "2026-12-24T14:55:00+01:00",
-  "verified_at": "2026-12-24T14:55:00+01:00",
+  "updated_at": "2026-12-24T15:00:00+01:00",
+  "verified_at": "2026-12-24T15:00:00+01:00",
   "promotions": [
-    {
-      "starts_at": null,
-      "expires_at": "2027-01-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 31 gennaio 2027",
-      "travel_period": null,
-      "codes": [
-        {
-          "code": "NEW8",
-          "label": "Web e app"
-        },
-        {
-          "code": "APPNEW8",
-          "label": "Solo app"
-        }
-      ],
-      "terms": [
-        "Valido per nuovi utenti e per il primo acquisto.",
-        "Lo sconto dell’8% si applica a un acquisto fino a 80 €.",
-        "Un utilizzo per utente; non cumulabile con altre promozioni."
-      ],
-      "featured": true,
-      "verified_at": "2026-12-24T13:00:00+01:00",
-      "id": "omio-new8-appnew8-2026",
-      "partner": "Omio",
-      "category": "Trasporti",
-      "title": "8% sul primo acquisto Omio",
-      "description": "Sconto sul primo acquisto di treni, autobus, voli e traghetti prenotati tramite Omio.",
-      "discount_label": "-8%",
-      "affiliate_url": "https://omio.sjv.io/E027K4",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
-      "image_alt": "Omio",
-      "source_label": "Pagina ufficiale Omio offerte"
-    },
-    {
-      "starts_at": "2026-12-25T00:00:00+01:00",
-      "expires_at": "2027-03-31T23:59:59+02:00",
-      "min_spend": null,
-      "booking_period": "Dal 25 dicembre 2026 al 31 marzo 2027",
-      "travel_period": null,
-      "codes": [
-        {
-          "code": "FIRSTTRIP10",
-          "label": "Web e app"
-        },
-        {
-          "code": "APPFIRSTTRIP10",
-          "label": "Solo app"
-        }
-      ],
-      "terms": [
-        "Valido per nuovi clienti e per il primo acquisto idoneo.",
-        "Lo sconto del 10% si applica a un acquisto fino a 80 €.",
-        "Non cumulabile con altre promozioni."
-      ],
-      "featured": true,
-      "verified_at": "2026-12-24T13:00:00+01:00",
-      "id": "omio-firsttrip10-2026",
-      "partner": "Omio",
-      "category": "Trasporti",
-      "title": "10% sul primo acquisto Omio",
-      "description": "Sconto sul primo acquisto idoneo di treni, autobus, voli e traghetti prenotati tramite Omio.",
-      "discount_label": "-10%",
-      "affiliate_url": "https://omio.sjv.io/E027K4",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
-      "image_alt": "Omio",
-      "source_label": "Comunicazione affiliati Omio"
-    },
-    {
-      "starts_at": "2026-12-21T00:00:00+00:00",
-      "expires_at": "2026-12-28T23:59:59+00:00",
-      "min_spend": null,
-      "booking_period": "Entro il 28 dicembre 2026, ore 23:59 UTC",
-      "travel_period": null,
-      "codes": [
-        {
-          "code": "HAPPY50",
-          "label": "Nuovi clienti"
-        },
-        {
-          "code": "NEWTOAIRALO50",
-          "label": "Nuovi clienti, disponibilità limitata"
-        }
-      ],
-      "terms": [
-        "Valido per nuovi clienti, inclusi i residenti in Italia.",
-        "Sconto massimo di 10 USD; un solo utilizzo.",
-        "HAPPY50 è limitato ai primi 250.000 utilizzi; anche NEWTOAIRALO50 ha disponibilità limitata.",
-        "Non cumulabile con altre promozioni."
-      ],
-      "featured": true,
-      "verified_at": "2026-12-24T13:00:00+01:00",
-      "id": "airalo-happy50-newtoairalo50-2026",
-      "partner": "Airalo",
-      "category": "eSIM",
-      "title": "50% sulla prima eSIM Airalo",
-      "description": "Metà prezzo sulla prima eSIM per nuovi clienti, fino a un massimo di 10 USD di sconto.",
-      "discount_label": "-50%",
-      "affiliate_url": "https://airalo.pxf.io/c/7384739/4118196/15608",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airalo.svg",
-      "image_alt": "Airalo",
-      "source_label": "Termini ufficiali Airalo Winter Promo 2026"
-    },
     {
       "starts_at": null,
       "expires_at": null,
@@ -114,11 +11,15 @@
       "codes": [
         {
           "code": "PackSaily15",
-          "label": "Primo acquisto in app"
+          "label": "Primo acquisto in app",
+          "expires_at": null,
+          "starts_at": null
         },
         {
           "code": "ORIZZONTIVIAGGI",
-          "label": "Codice Orizzonti Viaggi"
+          "label": "Codice Orizzonti Viaggi",
+          "expires_at": null,
+          "starts_at": null
         }
       ],
       "terms": [
@@ -137,69 +38,6 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/saily.svg",
       "image_alt": "Saily",
       "source_label": "Pannello affiliato Saily"
-    },
-    {
-      "starts_at": null,
-      "expires_at": null,
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
-      "codes": [
-        {
-          "code": "MYESIMNOW5",
-          "label": "eSIM viaggio -5%"
-        },
-        {
-          "code": "MONTHLYPLAN10",
-          "label": "Piani mensili -10%"
-        }
-      ],
-      "terms": [
-        "È possibile usare un solo codice per acquisto.",
-        "Scadenza e spesa minima non dichiarate nelle pagine ufficiali verificate."
-      ],
-      "featured": false,
-      "verified_at": "2026-12-24T13:00:00+01:00",
-      "id": "holafly-myesimnow5-monthlyplan10",
-      "partner": "Holafly",
-      "category": "eSIM",
-      "title": "5% sulle eSIM viaggio e 10% sui piani mensili",
-      "description": "Due codici Holafly: uno per le eSIM da viaggio e uno per i piani mensili.",
-      "discount_label": "Fino a -10%",
-      "affiliate_url": "https://holafly.sjv.io/orizzontiviaggi",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly.svg",
-      "image_alt": "Holafly",
-      "source_label": "Pagine ufficiali Holafly"
-    },
-    {
-      "id": "holafly-26joy10-newsletter-2026",
-      "partner": "Holafly",
-      "category": "eSIM",
-      "title": "10% Holafly con il codice della newsletter di Natale",
-      "description": "Sconto del 10% sulle eSIM Holafly per tutte le destinazioni, comunicato nella newsletter ricevuta il 24 dicembre 2026.",
-      "discount_label": "-10% newsletter",
-      "codes": [
-        {
-          "code": "26JOY10",
-          "label": "Newsletter Holafly"
-        }
-      ],
-      "starts_at": "2026-12-24T02:01:15+01:00",
-      "expires_at": "2026-12-27T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 27 dicembre 2026",
-      "travel_period": null,
-      "terms": [
-        "Offerta valida per tutte le destinazioni fino al 27 dicembre 2026.",
-        "Per gli Holafly Plans lo sconto si applica solo al primo ciclo di fatturazione, non ai rinnovi automatici.",
-        "Codice comunicato nella newsletter Holafly; verifica lo sconto nel carrello prima di pagare."
-      ],
-      "affiliate_url": "https://holafly.sjv.io/orizzontiviaggi",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly-newsletter-natale.svg",
-      "image_alt": "Newsletter Holafly di Natale",
-      "source_label": "Newsletter Holafly del 24 dicembre 2026",
-      "verified_at": "2026-12-24T13:42:00+01:00",
-      "featured": true
     },
     {
       "id": "viaggisicuri-newsletter-20-2026",
@@ -408,7 +246,9 @@
       "codes": [
         {
           "code": "NATALE",
-          "label": "Codice sconto Columbus"
+          "label": "Codice sconto Columbus",
+          "expires_at": "2027-01-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -438,15 +278,21 @@
       "codes": [
         {
           "code": "WELCOMETOYESIM",
-          "label": "15% primo acquisto"
+          "label": "15% primo acquisto",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         },
         {
           "code": "XMAS5",
-          "label": "5% piani globali selezionati"
+          "label": "5% piani globali selezionati",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         },
         {
           "code": "GLOBALDEC15",
-          "label": "15% se la promo natalizia non è disponibile nel tuo Paese"
+          "label": "15% se la promo natalizia non è disponibile nel tuo Paese",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -477,7 +323,9 @@
       "codes": [
         {
           "code": "ORIZZONTIVIAGGI5",
-          "label": "Codice sconto in app GetYourGuide"
+          "label": "Codice sconto in app GetYourGuide",
+          "expires_at": null,
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -497,40 +345,6 @@
       "featured": false
     },
     {
-      "id": "airalo-codici-affiliati-2026",
-      "partner": "Airalo",
-      "category": "eSIM",
-      "title": "15% nuovi clienti e 10% clienti esistenti",
-      "description": "Codici Airalo utili soprattutto dopo la promo del 50% o per chi ha già acquistato una eSIM.",
-      "discount_label": "-15% / -10%",
-      "codes": [
-        {
-          "code": "NEWTOAIRALO15",
-          "label": "15% prima eSIM nuovi clienti"
-        },
-        {
-          "code": "AIRALOESIM10",
-          "label": "10% clienti esistenti su eSIM da almeno 10 USD"
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2026-12-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
-      "terms": [
-        "NEWTOAIRALO15: 15% sulla prima eSIM, sconto massimo 100 USD, una volta per cliente.",
-        "AIRALOESIM10: 10% per clienti esistenti su eSIM da almeno 10 USD.",
-        "Non cumulabili con altre promozioni; verifica lo sconto al checkout."
-      ],
-      "affiliate_url": "https://airalo.pxf.io/c/7384739/4118196/15608",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airalo.svg",
-      "image_alt": "Airalo",
-      "source_label": "Codici affiliati Airalo verificati online il 24 dicembre 2026",
-      "verified_at": "2026-12-24T14:02:00+01:00",
-      "featured": false
-    },
-    {
       "id": "lastminute-app20-app15",
       "partner": "lastminute.com",
       "category": "Volo + hotel",
@@ -540,11 +354,15 @@
       "codes": [
         {
           "code": "APP20",
-          "label": "20 € su Volo + Hotel in app"
+          "label": "20 € su Volo + Hotel in app",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         },
         {
           "code": "APP15",
-          "label": "15 € sui voli in app"
+          "label": "15 € sui voli in app",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -600,25 +418,33 @@
       "codes": [
         {
           "code": "EUATT5OFF1022",
-          "label": "Attrazioni Europa selezionate -5%"
+          "label": "Attrazioni Europa selezionate -5%",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         },
         {
           "code": "ALLEUMOB5",
-          "label": "Trasporti Europa/UK -5%"
+          "label": "Trasporti Europa/UK -5%",
+          "expires_at": "2027-01-08T23:59:59+01:00",
+          "starts_at": null
         },
         {
           "code": "RAIL4ALL",
-          "label": "Biglietti treno -10%"
+          "label": "Biglietti treno -10%",
+          "expires_at": "2027-01-01T23:59:59+01:00",
+          "starts_at": null
         },
         {
           "code": "KLKCRUISEDEC8",
-          "label": "Crociere selezionate -8%"
+          "label": "Crociere selezionate -8%",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
-      "expires_at": "2027-01-08T23:59:59+01:00",
+      "expires_at": null,
       "min_spend": null,
-      "booking_period": "Entro le date indicate per ciascun codice",
+      "booking_period": null,
       "travel_period": null,
       "terms": [
         "EUATT5OFF1022 e KLKCRUISEDEC8 scadono il 31 dicembre 2026.",
@@ -643,7 +469,9 @@
       "codes": [
         {
           "code": "AHTP5",
-          "label": "TravelPass Silver, Gold e Platinum"
+          "label": "TravelPass Silver, Gold e Platinum",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -697,7 +525,9 @@
       "codes": [
         {
           "code": "LOLJORDAN5",
-          "label": "Tour di gruppo in Giordania"
+          "label": "Tour di gruppo in Giordania",
+          "expires_at": "2027-03-31T23:59:59+02:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -737,35 +567,6 @@
       "affiliate_url": "https://omio.sjv.io/c/7384739/2927570/7385",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
       "image_alt": "Omio",
-      "source_label": "Pannello Impact",
-      "verified_at": "2026-12-24T14:55:00+01:00",
-      "featured": false
-    },
-    {
-      "id": "holafly-orizzontiviaggi",
-      "partner": "Holafly",
-      "category": "eSIM",
-      "title": "Codice Holafly Orizzonti Viaggi",
-      "description": "Codice assegnato a Orizzonti Viaggi nel pannello affiliato: controlla lo sconto applicato nel carrello prima di pagare.",
-      "discount_label": "Codice",
-      "codes": [
-        {
-          "code": "ORIZZONTIVIAGGI",
-          "label": "Codice Orizzonti Viaggi"
-        }
-      ],
-      "starts_at": null,
-      "expires_at": null,
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
-      "terms": [
-        "Il pannello non dichiara una percentuale fissa.",
-        "Controlla lo sconto applicato prima di pagare."
-      ],
-      "affiliate_url": "https://holafly.sjv.io/c/7384739/3920145/24764",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly.svg",
-      "image_alt": "Holafly",
       "source_label": "Pannello Impact",
       "verified_at": "2026-12-24T14:55:00+01:00",
       "featured": false
@@ -915,157 +716,6 @@
       "featured": false
     },
     {
-      "id": "tiqets-christmas5-2026",
-      "partner": "Tiqets",
-      "category": "Attrazioni",
-      "title": "5% sulle attrazioni invernali Tiqets",
-      "description": "Sconto sulle attrazioni invernali Tiqets.",
-      "discount_label": "-5%",
-      "codes": [
-        {
-          "code": "CHRISTMAS5",
-          "label": "Attrazioni invernali"
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2027-01-03T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 3 gennaio 2027",
-      "travel_period": null,
-      "terms": [
-        "Controlla che lo sconto compaia prima di pagare."
-      ],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fen%2F",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
-      "image_alt": "Tiqets",
-      "source_label": "Pannello Awin",
-      "verified_at": "2026-12-24T14:55:00+01:00",
-      "featured": true
-    },
-    {
-      "id": "leonardo-evian2026",
-      "partner": "Leonardo Hotels",
-      "category": "Hotel",
-      "title": "20% a Évian + bottiglia di vino",
-      "description": "20% sulla migliore tariffa disponibile all’Hotel Évian-les-Bains by Leonardo Hotels e bottiglia di vino in omaggio soggetta a disponibilità.",
-      "discount_label": "-20%",
-      "codes": [
-        {
-          "code": "EVIAN2026",
-          "label": "Hotel Évian-les-Bains"
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2027-01-04T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 4 gennaio 2027",
-      "travel_period": "Soggiorno entro il 4 gennaio 2027",
-      "terms": [
-        "Prenota e soggiorna entro il 4 gennaio 2027.",
-        "Bottiglia di vino soggetta a disponibilità.",
-        "Si applica la politica di cancellazione di tre giorni indicata da Leonardo Hotels."
-      ],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=49423&awinaffid=2921903&ued=https%3A%2F%2Fwww.leonardo-hotels.it%2Fevian-les-bains%2Fhotel-evian-les-bains-by-leonardo-hotels%3FpromoCode%3DEVIAN2026",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/leonardo.svg",
-      "image_alt": "Leonardo Hotels",
-      "source_label": "Pannello Awin",
-      "verified_at": "2026-12-24T14:55:00+01:00",
-      "featured": false
-    },
-    {
-      "id": "leonardo-garda20-2027",
-      "partner": "Leonardo Hotels",
-      "category": "Hotel",
-      "title": "20% sul Lago di Garda",
-      "description": "Sconto Leonardo Hotels sul Lago di Garda.",
-      "discount_label": "-20%",
-      "codes": [
-        {
-          "code": "LEOGARDA20",
-          "label": "Lago di Garda"
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2027-01-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 31 gennaio 2027",
-      "travel_period": null,
-      "terms": [
-        "Controlla date, tariffa e cancellazione prima di prenotare."
-      ],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=49423&awinaffid=2921903&ued=https%3A%2F%2Fwww.leonardo-hotels.it%2Flake-garda%2Fleonardo-hotel-lago-di-garda-wellness-and-spa",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/leonardo.svg",
-      "image_alt": "Leonardo Hotels",
-      "source_label": "Pannello Awin",
-      "verified_at": "2026-12-24T14:55:00+01:00",
-      "featured": false
-    },
-    {
-      "id": "tiqets-transfers5-2027",
-      "partner": "Tiqets",
-      "category": "Trasporti",
-      "title": "5% sui transfer Tiqets",
-      "description": "Sconto sui transfer prenotati su Tiqets.",
-      "discount_label": "-5%",
-      "codes": [
-        {
-          "code": "TRANSFERS5",
-          "label": "Transfer"
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2027-01-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 31 gennaio 2027",
-      "travel_period": null,
-      "terms": [
-        "Controlla che lo sconto compaia prima di pagare."
-      ],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fen%2Fenjoy-10-off-your-transfer-pc5196%2F%3Fgroupby%3Dcountry",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
-      "image_alt": "Tiqets",
-      "source_label": "Pannello Awin",
-      "verified_at": "2026-12-24T14:55:00+01:00",
-      "featured": false
-    },
-    {
-      "id": "tiqets-codici-musei-parchi-zoo",
-      "partner": "Tiqets",
-      "category": "Attrazioni",
-      "title": "Codici Tiqets musei, parchi e zoo",
-      "description": "Sconti Tiqets su musei, parchi divertimento e zoo in tutto il mondo.",
-      "discount_label": "fino a -6%",
-      "codes": [
-        {
-          "code": "TIQETSMUSEUMS",
-          "label": "Musei -6%"
-        },
-        {
-          "code": "5OFFPARKS",
-          "label": "Parchi divertimento -5%"
-        },
-        {
-          "code": "5OFFZOO",
-          "label": "Zoo -5%"
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2028-12-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
-      "terms": [
-        "Valido sui prodotti indicati per ciascun codice.",
-        "Controlla che lo sconto compaia prima di pagare."
-      ],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fit%2Fattrazioni-italia-z50109%2F",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
-      "image_alt": "Tiqets",
-      "source_label": "Pannello Awin",
-      "verified_at": "2026-12-24T14:55:00+01:00",
-      "featured": false
-    },
-    {
       "id": "wanderly-esim-10",
       "partner": "Wanderly eSIM",
       "category": "eSIM",
@@ -1075,11 +725,15 @@
       "codes": [
         {
           "code": "WELCOME10",
-          "label": "Prima eSIM"
+          "label": "Prima eSIM",
+          "expires_at": "2028-01-01T23:59:59+01:00",
+          "starts_at": null
         },
         {
           "code": "SAVE10",
-          "label": "Qualsiasi piano eSIM"
+          "label": "Qualsiasi piano eSIM",
+          "expires_at": "2028-01-01T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -1107,7 +761,9 @@
       "codes": [
         {
           "code": "eSIMPRIME10",
-          "label": "Tutte le eSIM da viaggio"
+          "label": "Tutte le eSIM da viaggio",
+          "expires_at": "2027-12-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -1135,7 +791,9 @@
       "codes": [
         {
           "code": "WELCOME10",
-          "label": "Prima eSIM"
+          "label": "Prima eSIM",
+          "expires_at": "2027-12-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -1151,6 +809,267 @@
       "image_alt": "Sunsy",
       "source_label": "Pannello Awin",
       "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "MYESIMNOW5",
+          "label": "eSIM viaggio -5%",
+          "expires_at": null,
+          "starts_at": null
+        },
+        {
+          "code": "MONTHLYPLAN10",
+          "label": "Piani mensili -10%",
+          "expires_at": null,
+          "starts_at": null
+        },
+        {
+          "code": "26JOY10",
+          "label": "Newsletter Holafly",
+          "expires_at": "2026-12-27T23:59:59+01:00",
+          "starts_at": "2026-12-24T02:01:15+01:00"
+        },
+        {
+          "code": "ORIZZONTIVIAGGI",
+          "label": "Codice Orizzonti Viaggi",
+          "expires_at": null,
+          "starts_at": null,
+          "affiliate_url": "https://holafly.sjv.io/c/7384739/3920145/24764"
+        }
+      ],
+      "terms": [
+        "È possibile usare un solo codice per acquisto.",
+        "Scadenza e spesa minima non dichiarate nelle pagine ufficiali verificate.",
+        "Offerta valida per tutte le destinazioni fino al 27 dicembre 2026.",
+        "Per gli Holafly Plans lo sconto si applica solo al primo ciclo di fatturazione, non ai rinnovi automatici.",
+        "Codice comunicato nella newsletter Holafly; verifica lo sconto nel carrello prima di pagare.",
+        "Il pannello non dichiara una percentuale fissa.",
+        "Controlla lo sconto applicato prima di pagare."
+      ],
+      "featured": true,
+      "verified_at": "2026-12-24T15:00:00+01:00",
+      "id": "holafly-codici",
+      "partner": "Holafly",
+      "category": "eSIM",
+      "title": "Codici sconto Holafly",
+      "description": "Tutti i codici Holafly attivi in un unico blocco, ognuno con la sua scadenza.",
+      "discount_label": "Codici",
+      "affiliate_url": "https://holafly.sjv.io/orizzontiviaggi",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly.svg",
+      "image_alt": "Holafly",
+      "source_label": "Pagine ufficiali Holafly"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "NEW8",
+          "label": "Web e app",
+          "expires_at": "2027-01-31T23:59:59+01:00",
+          "starts_at": null
+        },
+        {
+          "code": "APPNEW8",
+          "label": "Solo app",
+          "expires_at": "2027-01-31T23:59:59+01:00",
+          "starts_at": null
+        },
+        {
+          "code": "FIRSTTRIP10",
+          "label": "Web e app",
+          "expires_at": "2027-03-31T23:59:59+02:00",
+          "starts_at": "2026-12-25T00:00:00+01:00"
+        },
+        {
+          "code": "APPFIRSTTRIP10",
+          "label": "Solo app",
+          "expires_at": "2027-03-31T23:59:59+02:00",
+          "starts_at": "2026-12-25T00:00:00+01:00"
+        }
+      ],
+      "terms": [
+        "Valido per nuovi utenti e per il primo acquisto.",
+        "Lo sconto dell’8% si applica a un acquisto fino a 80 €.",
+        "Un utilizzo per utente; non cumulabile con altre promozioni.",
+        "Valido per nuovi clienti e per il primo acquisto idoneo.",
+        "Lo sconto del 10% si applica a un acquisto fino a 80 €.",
+        "Non cumulabile con altre promozioni."
+      ],
+      "featured": true,
+      "verified_at": "2026-12-24T15:00:00+01:00",
+      "id": "omio-codici-primo-acquisto",
+      "partner": "Omio",
+      "category": "Trasporti",
+      "title": "Codici Omio primo acquisto",
+      "description": "Codici Omio per il primo acquisto, ognuno con la sua scadenza. Dal 25 dicembre i codici al 10% sono i migliori.",
+      "discount_label": "fino a -10%",
+      "affiliate_url": "https://omio.sjv.io/E027K4",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
+      "image_alt": "Omio",
+      "source_label": "Pagina ufficiale Omio offerte"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "HAPPY50",
+          "label": "Nuovi clienti",
+          "expires_at": "2026-12-28T23:59:59+00:00",
+          "starts_at": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "code": "NEWTOAIRALO50",
+          "label": "Nuovi clienti, disponibilità limitata",
+          "expires_at": "2026-12-28T23:59:59+00:00",
+          "starts_at": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "code": "NEWTOAIRALO15",
+          "label": "15% prima eSIM nuovi clienti",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
+        },
+        {
+          "code": "AIRALOESIM10",
+          "label": "10% clienti esistenti su eSIM da almeno 10 USD",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
+        }
+      ],
+      "terms": [
+        "Valido per nuovi clienti, inclusi i residenti in Italia.",
+        "Sconto massimo di 10 USD; un solo utilizzo.",
+        "HAPPY50 è limitato ai primi 250.000 utilizzi; anche NEWTOAIRALO50 ha disponibilità limitata.",
+        "Non cumulabile con altre promozioni.",
+        "NEWTOAIRALO15: 15% sulla prima eSIM, sconto massimo 100 USD, una volta per cliente.",
+        "AIRALOESIM10: 10% per clienti esistenti su eSIM da almeno 10 USD.",
+        "Non cumulabili con altre promozioni; verifica lo sconto al checkout."
+      ],
+      "featured": true,
+      "verified_at": "2026-12-24T15:00:00+01:00",
+      "id": "airalo-codici",
+      "partner": "Airalo",
+      "category": "eSIM",
+      "title": "Codici sconto Airalo",
+      "description": "Tutti i codici Airalo attivi in un unico blocco, ognuno con la sua scadenza.",
+      "discount_label": "fino a -50%",
+      "affiliate_url": "https://airalo.pxf.io/c/7384739/4118196/15608",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airalo.svg",
+      "image_alt": "Airalo",
+      "source_label": "Termini ufficiali Airalo Winter Promo 2026"
+    },
+    {
+      "id": "tiqets-codici",
+      "partner": "Tiqets",
+      "category": "Attrazioni",
+      "title": "Codici sconto Tiqets",
+      "description": "Tutti i codici Tiqets attivi in un unico blocco, ognuno con la sua scadenza.",
+      "discount_label": "fino a -6%",
+      "codes": [
+        {
+          "code": "CHRISTMAS5",
+          "label": "Attrazioni invernali",
+          "expires_at": "2027-01-03T23:59:59+01:00",
+          "starts_at": null
+        },
+        {
+          "code": "TRANSFERS5",
+          "label": "Transfer",
+          "expires_at": "2027-01-31T23:59:59+01:00",
+          "starts_at": null,
+          "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fen%2Fenjoy-10-off-your-transfer-pc5196%2F%3Fgroupby%3Dcountry"
+        },
+        {
+          "code": "TIQETSMUSEUMS",
+          "label": "Musei -6%",
+          "expires_at": "2028-12-31T23:59:59+01:00",
+          "starts_at": null,
+          "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fit%2Fattrazioni-italia-z50109%2F"
+        },
+        {
+          "code": "5OFFPARKS",
+          "label": "Parchi divertimento -5%",
+          "expires_at": "2028-12-31T23:59:59+01:00",
+          "starts_at": null,
+          "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fit%2Fattrazioni-italia-z50109%2F"
+        },
+        {
+          "code": "5OFFZOO",
+          "label": "Zoo -5%",
+          "expires_at": "2028-12-31T23:59:59+01:00",
+          "starts_at": null,
+          "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fit%2Fattrazioni-italia-z50109%2F"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Controlla che lo sconto compaia prima di pagare.",
+        "Valido sui prodotti indicati per ciascun codice."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fen%2F",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
+      "image_alt": "Tiqets",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T15:00:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "leonardo-hotels-codici",
+      "partner": "Leonardo Hotels",
+      "category": "Hotel",
+      "title": "Codici Leonardo Hotels",
+      "description": "Codici Leonardo Hotels attivi, ognuno con la sua scadenza e il suo link.",
+      "discount_label": "-20%",
+      "codes": [
+        {
+          "code": "EVIAN2026",
+          "label": "Hotel Évian-les-Bains",
+          "expires_at": "2027-01-04T23:59:59+01:00",
+          "starts_at": null
+        },
+        {
+          "code": "LEOGARDA20",
+          "label": "Lago di Garda",
+          "expires_at": "2027-01-31T23:59:59+01:00",
+          "starts_at": null,
+          "affiliate_url": "https://www.awin1.com/cread.php?awinmid=49423&awinaffid=2921903&ued=https%3A%2F%2Fwww.leonardo-hotels.it%2Flake-garda%2Fleonardo-hotel-lago-di-garda-wellness-and-spa"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Prenota e soggiorna entro il 4 gennaio 2027.",
+        "Bottiglia di vino soggetta a disponibilità.",
+        "Si applica la politica di cancellazione di tre giorni indicata da Leonardo Hotels.",
+        "Controlla date, tariffa e cancellazione prima di prenotare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=49423&awinaffid=2921903&ued=https%3A%2F%2Fwww.leonardo-hotels.it%2Fevian-les-bains%2Fhotel-evian-les-bains-by-leonardo-hotels%3FpromoCode%3DEVIAN2026",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/leonardo.svg",
+      "image_alt": "Leonardo Hotels",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T15:00:00+01:00",
       "featured": false
     }
   ]
