@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T14:02:00+01:00",
-  "verified_at": "2026-12-24T14:02:00+01:00",
+  "updated_at": "2026-12-24T14:08:00+01:00",
+  "verified_at": "2026-12-24T14:08:00+01:00",
   "promotions": [
     {
       "starts_at": null,
@@ -524,6 +524,66 @@
       "image_alt": "Airalo",
       "source_label": "Codici affiliati Airalo verificati online il 24 dicembre 2026",
       "verified_at": "2026-12-24T14:02:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "lastminute-app20-app15",
+      "partner": "lastminute.com",
+      "category": "Volo + hotel",
+      "title": "20 € su Volo + Hotel e 15 € sui voli in app",
+      "description": "Codici pubblici lastminute.com mostrati nella pagina ufficiale dell’app: APP20 per Volo + Hotel e APP15 per i voli.",
+      "discount_label": "-20 € / -15 €",
+      "codes": [
+        {
+          "code": "APP20",
+          "label": "20 € su Volo + Hotel in app"
+        },
+        {
+          "code": "APP15",
+          "label": "15 € sui voli in app"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+01:00",
+      "min_spend": "250 € per APP20; 100 € per APP15",
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Solo prenotazioni in app lastminute.com, inserendo il codice prima di completare la prenotazione.",
+        "APP20: 20 € su pacchetto Volo + Hotel, spesa minima 250 €, valido fino al 31/12/2026 alle 23:59, una volta sola.",
+        "APP15: voucher voli in app, spesa minima 100 €; verifica importo e validità mostrati in app prima di pagare.",
+        "Non cumulabili con altri voucher/promozioni, cashback o gift card."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?s=4833546&v=12374&q=332324&r=2921903",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/lastminute.svg",
+      "image_alt": "lastminute.com",
+      "source_label": "Pagina ufficiale app e termini voucher lastminute.com verificati il 24 dicembre 2026",
+      "verified_at": "2026-12-24T14:08:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "booking-genius-late-escape",
+      "partner": "Booking.com",
+      "category": "Hotel",
+      "title": "Genius e offerte Late Escape senza codice",
+      "description": "Booking.com non usa codici da digitare: gli sconti compaiono sulle strutture aderenti con Genius, offerte stagionali/Late Escape e tariffe app.",
+      "discount_label": "Sconti sulle strutture",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Accedi con il tuo account Booking.com per vedere prezzi Genius e offerte riservate.",
+        "Cerca i badge di sconto sulle strutture aderenti e confronta sempre il prezzo finale con cancellazione e tasse.",
+        "Scadenza e percentuale variano per struttura e periodo; verifica prima di prenotare."
+      ],
+      "affiliate_url": "https://booking.stay22.com/orizzontiviaggi/FqMwYF801p",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/booking.svg",
+      "image_alt": "Booking.com",
+      "source_label": "Offerte pubbliche Booking.com verificate il 24 dicembre 2026",
+      "verified_at": "2026-12-24T14:08:00+01:00",
       "featured": false
     }
   ]
