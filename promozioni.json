@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T13:57:00+01:00",
-  "verified_at": "2026-12-24T13:57:00+01:00",
+  "updated_at": "2026-12-24T14:02:00+01:00",
+  "verified_at": "2026-12-24T14:02:00+01:00",
   "promotions": [
     {
       "starts_at": null,
@@ -392,6 +392,138 @@
       "image_alt": "Expedia",
       "source_label": "Pagina ufficiale Expedia One Key",
       "verified_at": "2026-12-24T13:00:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "columbus-natale",
+      "partner": "Columbus Assicurazioni",
+      "category": "Assicurazioni",
+      "title": "Codice NATALE: 10% viaggio singolo e 20% annuale",
+      "description": "Codice Columbus per risparmiare sulle polizze viaggio singolo e Annuale Multiviaggio, con franchigia zero gratis secondo la promozione.",
+      "discount_label": "-10% / -20%",
+      "codes": [
+        {
+          "code": "NATALE",
+          "label": "Codice sconto Columbus"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-01-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "10% sulle polizze viaggio singolo e 20% sull’Annuale Multiviaggio.",
+        "Inserisci NATALE nel campo Codice Sconto al primo passaggio del preventivo e verifica lo sconto prima di pagare.",
+        "Leggi sempre massimali, franchigie, esclusioni e condizioni sanitarie prima di acquistare."
+      ],
+      "affiliate_url": "https://clk.tradedoubler.com/click?p=76623&a=3493074",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/columbus.svg",
+      "image_alt": "Columbus Assicurazioni",
+      "source_label": "Promozione Columbus verificata online il 24 dicembre 2026",
+      "verified_at": "2026-12-24T14:02:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "yesim-welcome-xmas",
+      "partner": "Yesim",
+      "category": "eSIM",
+      "title": "15% sul primo acquisto e codici di dicembre",
+      "description": "Codici Yesim per il primo acquisto e per i piani globali selezionati nel periodo natalizio.",
+      "discount_label": "Fino a -15%",
+      "codes": [
+        {
+          "code": "WELCOMETOYESIM",
+          "label": "15% primo acquisto"
+        },
+        {
+          "code": "XMAS5",
+          "label": "5% piani globali selezionati"
+        },
+        {
+          "code": "GLOBALDEC15",
+          "label": "15% se la promo natalizia non è disponibile nel tuo Paese"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "WELCOMETOYESIM è indicato da Yesim per il primo acquisto eSIM con sconto del 15%.",
+        "XMAS5 vale su piani globali selezionati dal 1 al 31 dicembre.",
+        "GLOBALDEC15 è l’alternativa indicata da Yesim dove la promozione natalizia non è disponibile per restrizioni normative/operative.",
+        "Verifica sempre lo sconto nel carrello prima di pagare."
+      ],
+      "affiliate_url": "https://yesim.tpx.lt/mjwi5IVB",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/yesim.svg",
+      "image_alt": "Yesim",
+      "source_label": "Pagine ufficiali Yesim verificate il 24 dicembre 2026",
+      "verified_at": "2026-12-24T14:02:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "getyourguide-orizzontiviaggi5",
+      "partner": "GetYourGuide",
+      "category": "Attrazioni",
+      "title": "5% in app con il codice Orizzonti Viaggi",
+      "description": "Codice Orizzonti Viaggi per ottenere il 5% di sconto sulle attività GetYourGuide prenotate in app.",
+      "discount_label": "-5% in app",
+      "codes": [
+        {
+          "code": "ORIZZONTIVIAGGI5",
+          "label": "Codice sconto in app GetYourGuide"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Usa il codice nell’app GetYourGuide e verifica lo sconto prima di pagare.",
+        "Scadenza non dichiarata; alcune attività possono essere escluse."
+      ],
+      "affiliate_url": "https://www.getyourguide.com/?partner_id=EGEAXKM&utm_medium=online_publisher",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/getyourguide.svg",
+      "image_alt": "GetYourGuide",
+      "source_label": "Codice Orizzonti Viaggi pubblicato sul sito",
+      "verified_at": "2026-12-24T14:02:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "airalo-codici-affiliati-2026",
+      "partner": "Airalo",
+      "category": "eSIM",
+      "title": "15% nuovi clienti e 10% clienti esistenti",
+      "description": "Codici Airalo utili soprattutto dopo la promo del 50% o per chi ha già acquistato una eSIM.",
+      "discount_label": "-15% / -10%",
+      "codes": [
+        {
+          "code": "NEWTOAIRALO15",
+          "label": "15% prima eSIM nuovi clienti"
+        },
+        {
+          "code": "AIRALOESIM10",
+          "label": "10% clienti esistenti su eSIM da almeno 10 USD"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "NEWTOAIRALO15: 15% sulla prima eSIM, sconto massimo 100 USD, una volta per cliente.",
+        "AIRALOESIM10: 10% per clienti esistenti su eSIM da almeno 10 USD.",
+        "Non cumulabili con altre promozioni; verifica lo sconto al checkout."
+      ],
+      "affiliate_url": "https://airalo.pxf.io/c/7384739/4118196/15608",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airalo.svg",
+      "image_alt": "Airalo",
+      "source_label": "Codici affiliati Airalo verificati online il 24 dicembre 2026",
+      "verified_at": "2026-12-24T14:02:00+01:00",
       "featured": false
     }
   ]
