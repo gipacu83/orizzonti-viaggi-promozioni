@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T13:00:00+01:00",
-  "verified_at": "2026-12-24T13:00:00+01:00",
+  "updated_at": "2026-12-24T13:42:00+01:00",
+  "verified_at": "2026-12-24T13:42:00+01:00",
   "promotions": [
     {
       "starts_at": null,
@@ -338,6 +338,61 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
       "image_alt": "Expedia",
       "source_label": "Pagina ufficiale Expedia One Key"
+    },
+    {
+      "id": "holafly-26joy10-newsletter-2026",
+      "partner": "Holafly",
+      "category": "eSIM",
+      "title": "10% Holafly con il codice della newsletter di Natale",
+      "description": "Sconto del 10% sulle eSIM Holafly per tutte le destinazioni, comunicato nella newsletter ricevuta il 24 dicembre 2026.",
+      "discount_label": "-10% newsletter",
+      "codes": [
+        {
+          "code": "26JOY10",
+          "label": "Newsletter Holafly"
+        }
+      ],
+      "starts_at": "2026-12-24T02:01:15+01:00",
+      "expires_at": "2026-12-27T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 27 dicembre 2026",
+      "travel_period": null,
+      "terms": [
+        "Offerta valida per tutte le destinazioni fino al 27 dicembre 2026.",
+        "Per gli Holafly Plans lo sconto si applica solo al primo ciclo di fatturazione, non ai rinnovi automatici.",
+        "Codice comunicato nella newsletter Holafly; verifica lo sconto nel carrello prima di pagare."
+      ],
+      "affiliate_url": "https://holafly.sjv.io/orizzontiviaggi",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly-newsletter-natale.svg",
+      "image_alt": "Newsletter Holafly di Natale",
+      "source_label": "Newsletter Holafly del 24 dicembre 2026",
+      "verified_at": "2026-12-24T13:42:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "viaggisicuri-newsletter-20-2026",
+      "partner": "Viaggi Sicuri",
+      "category": "Assicurazioni",
+      "title": "20% sulla polizza viaggio dalla newsletter",
+      "description": "Promozione del 20% sulla polizza viaggio comunicata nella newsletter Viaggi Sicuri del 24 dicembre 2026, con ultime 24 ore di validità dichiarate.",
+      "discount_label": "-20% newsletter",
+      "codes": [],
+      "starts_at": "2026-12-24T11:27:29+01:00",
+      "expires_at": "2026-12-25T11:27:29+01:00",
+      "min_spend": null,
+      "booking_period": "Ultime 24 ore dichiarate nella newsletter del 24 dicembre 2026",
+      "travel_period": null,
+      "terms": [
+        "Nella newsletter non è indicato un codice sconto testuale.",
+        "Condizioni dettagliate e spesa minima non erano dichiarate nell'email.",
+        "Controlla che lo sconto del 20% risulti nel preventivo prima di pagare; leggi massimali, franchigie ed esclusioni."
+      ],
+      "affiliate_url": "https://clk.tradedoubler.com/click?p=249882&a=3493074",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/viaggisicuri-newsletter.svg",
+      "image_alt": "Newsletter Viaggi Sicuri -20% polizza viaggio",
+      "source_label": "Newsletter Viaggi Sicuri del 24 dicembre 2026",
+      "verified_at": "2026-12-24T13:42:00+01:00",
+      "featured": true
     }
   ]
 }
