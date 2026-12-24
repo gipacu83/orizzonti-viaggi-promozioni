@@ -76,3 +76,7 @@ Per una nuova immagine:
 5. puntare `image_url` all’URL raw GitHub del file SVG.
 
 Non usare immagini hotlinkate dalle newsletter e non inserire pixel di tracciamento.
+
+## Codici raggruppati per partner
+
+I codici dello stesso partner vanno in un unico blocco/card (es. tutti i codici Holafly insieme). Ogni codice in `codes[]` porta la propria `expires_at` (e `starts_at`/`affiliate_url` se diversi dal blocco): la pagina mostra la scadenza vicino a ogni codice e il feedback "Questo codice è ancora attivo?" è per singolo codice, non per tutto il blocco. Dopo 5 "No" si nasconde solo quel codice; la card sparisce solo se non resta nessun codice visibile. Le promozioni senza codice mantengono il feedback sul blocco.
