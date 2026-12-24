@@ -1,0 +1,343 @@
+{
+  "updated_at": "2026-12-24T13:00:00+01:00",
+  "verified_at": "2026-12-24T13:00:00+01:00",
+  "promotions": [
+    {
+      "starts_at": null,
+      "expires_at": "2027-01-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 gennaio 2027",
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "NEW8",
+          "label": "Web e app"
+        },
+        {
+          "code": "APPNEW8",
+          "label": "Solo app"
+        }
+      ],
+      "terms": [
+        "Valido per nuovi utenti e per il primo acquisto.",
+        "Lo sconto dell’8% si applica a un acquisto fino a 80 €.",
+        "Un utilizzo per utente; non cumulabile con altre promozioni."
+      ],
+      "featured": true,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "omio-new8-appnew8-2026",
+      "partner": "Omio",
+      "category": "Trasporti",
+      "title": "8% sul primo acquisto Omio",
+      "description": "Sconto sul primo acquisto di treni, autobus, voli e traghetti prenotati tramite Omio.",
+      "discount_label": "-8%",
+      "affiliate_url": "https://omio.sjv.io/E027K4",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
+      "image_alt": "Omio",
+      "source_label": "Pagina ufficiale Omio offerte"
+    },
+    {
+      "starts_at": "2026-12-25T00:00:00+01:00",
+      "expires_at": "2027-03-31T23:59:59+02:00",
+      "min_spend": null,
+      "booking_period": "Dal 25 dicembre 2026 al 31 marzo 2027",
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "FIRSTTRIP10",
+          "label": "Web e app"
+        },
+        {
+          "code": "APPFIRSTTRIP10",
+          "label": "Solo app"
+        }
+      ],
+      "terms": [
+        "Valido per nuovi clienti e per il primo acquisto idoneo.",
+        "Lo sconto del 10% si applica a un acquisto fino a 80 €.",
+        "Non cumulabile con altre promozioni."
+      ],
+      "featured": true,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "omio-firsttrip10-2026",
+      "partner": "Omio",
+      "category": "Trasporti",
+      "title": "10% sul primo acquisto Omio",
+      "description": "Sconto sul primo acquisto idoneo di treni, autobus, voli e traghetti prenotati tramite Omio.",
+      "discount_label": "-10%",
+      "affiliate_url": "https://omio.sjv.io/E027K4",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
+      "image_alt": "Omio",
+      "source_label": "Comunicazione affiliati Omio"
+    },
+    {
+      "starts_at": "2026-12-21T00:00:00+00:00",
+      "expires_at": "2026-12-28T23:59:59+00:00",
+      "min_spend": null,
+      "booking_period": "Entro il 28 dicembre 2026, ore 23:59 UTC",
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "HAPPY50",
+          "label": "Nuovi clienti"
+        },
+        {
+          "code": "NEWTOAIRALO50",
+          "label": "Nuovi clienti, disponibilità limitata"
+        }
+      ],
+      "terms": [
+        "Valido per nuovi clienti, inclusi i residenti in Italia.",
+        "Sconto massimo di 10 USD; un solo utilizzo.",
+        "HAPPY50 è limitato ai primi 250.000 utilizzi; anche NEWTOAIRALO50 ha disponibilità limitata.",
+        "Non cumulabile con altre promozioni."
+      ],
+      "featured": true,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "airalo-happy50-newtoairalo50-2026",
+      "partner": "Airalo",
+      "category": "eSIM",
+      "title": "50% sulla prima eSIM Airalo",
+      "description": "Metà prezzo sulla prima eSIM per nuovi clienti, fino a un massimo di 10 USD di sconto.",
+      "discount_label": "-50%",
+      "affiliate_url": "https://airalo.pxf.io/c/7384739/4118196/15608",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airalo.svg",
+      "image_alt": "Airalo",
+      "source_label": "Termini ufficiali Airalo Winter Promo 2026"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "PackSaily15",
+          "label": "Primo acquisto in app"
+        }
+      ],
+      "terms": [
+        "Valido una sola volta per account.",
+        "Scadenza e spesa minima non dichiarate nella pagina ufficiale verificata."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "saily-packsaily15",
+      "partner": "Saily",
+      "category": "eSIM",
+      "title": "15% sul primo acquisto in app Saily",
+      "description": "Sconto sul primo acquisto di una eSIM effettuato nell’app Saily.",
+      "discount_label": "-15%",
+      "affiliate_url": "https://saily.com/orizzontiviaggi",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/saily.svg",
+      "image_alt": "Saily",
+      "source_label": "Pagina ufficiale Saily coupon"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [
+        {
+          "code": "MYESIMNOW5",
+          "label": "eSIM viaggio -5%"
+        },
+        {
+          "code": "MONTHLYPLAN10",
+          "label": "Piani mensili -10%"
+        }
+      ],
+      "terms": [
+        "È possibile usare un solo codice per acquisto.",
+        "Scadenza e spesa minima non dichiarate nelle pagine ufficiali verificate."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "holafly-myesimnow5-monthlyplan10",
+      "partner": "Holafly",
+      "category": "eSIM",
+      "title": "5% sulle eSIM viaggio e 10% sui piani mensili",
+      "description": "Due codici Holafly: uno per le eSIM da viaggio e uno per i piani mensili.",
+      "discount_label": "Fino a -10%",
+      "affiliate_url": "https://holafly.sjv.io/orizzontiviaggi",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly.svg",
+      "image_alt": "Holafly",
+      "source_label": "Pagine ufficiali Holafly"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [],
+      "terms": [
+        "Non serve un codice: lo sconto viene applicato sulle offerte idonee.",
+        "Scadenza e spesa minima non dichiarate; controlla il prezzo finale prima di pagare."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "tiqets-deals-5",
+      "partner": "Tiqets",
+      "category": "Attrazioni",
+      "title": "5% automatico sulle offerte Tiqets",
+      "description": "Sconto automatico del 5% sulle attrazioni incluse nelle pagine offerte per destinazione.",
+      "discount_label": "-5% automatico",
+      "affiliate_url": "https://tiqets.tpx.lt/of35xGgR",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
+      "image_alt": "Tiqets",
+      "source_label": "Pagina ufficiale Tiqets deals"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": "Estate 2027",
+      "codes": [],
+      "terms": [
+        "Non è indicato un codice sconto.",
+        "Scadenza, spesa minima e condizioni dettagliate non erano dichiarate nella comunicazione ufficiale verificata.",
+        "Lo sconto effettivo dipende dalla vacanza selezionata."
+      ],
+      "featured": true,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "veratour-super-prenotazione-anticipata-estate-2027",
+      "partner": "Veratour",
+      "category": "Vacanze",
+      "title": "Super Prenotazione anticipata Estate 2027",
+      "description": "Sconto immediato fino a 400 € sulle vacanze Veratour per l’estate 2027 incluse nella promozione.",
+      "discount_label": "Fino a -400 €",
+      "affiliate_url": "https://clk.tradedoubler.com/click?p=328374&a=3493074&url=https%3A%2F%2Fwww.veratour.it%2Fofferte",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/veratour.svg",
+      "image_alt": "Veratour",
+      "source_label": "Email ufficiale Veratour del 23 dicembre 2026"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [],
+      "terms": [
+        "Non è indicato un codice sconto.",
+        "Termini dettagliati, scadenza e spesa minima non erano mostrati nella pagina ufficiale verificata.",
+        "Controlla prezzo finale e condizioni della tariffa prima di prenotare."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "europcar-giochi-invernali-15",
+      "partner": "Europcar",
+      "category": "Auto a noleggio",
+      "title": "Giochi Invernali: fino al 15% di sconto",
+      "description": "Promozione Europcar con sconto fino al 15% sui noleggi inclusi nell’offerta.",
+      "discount_label": "Fino a -15%",
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=7629&awinaffid=2921903&campaign=Europcar+IT&ued=https%3A%2F%2Fwww.europcar.it%2Fit-it",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/europcar.svg",
+      "image_alt": "Europcar",
+      "source_label": "Pagina ufficiale Europcar"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [],
+      "terms": [
+        "Richiede l’iscrizione gratuita a Privilege For You e l’accesso con il proprio account.",
+        "Beneficio permanente secondo la pagina ufficiale verificata; condizioni della tariffa da controllare in prenotazione."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "europcar-privilege-for-you-10",
+      "partner": "Europcar",
+      "category": "Auto a noleggio",
+      "title": "Privilege For You: 10% per i membri",
+      "description": "Sconto del 10% riservato ai membri del programma gratuito Europcar Privilege For You.",
+      "discount_label": "-10% membri",
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=7629&awinaffid=2921903&campaign=Europcar+IT&ued=https%3A%2F%2Fwww.europcar.it%2Fit-it",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/europcar.svg",
+      "image_alt": "Europcar",
+      "source_label": "Pagina ufficiale Europcar Privilege For You"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [],
+      "terms": [
+        "L’offerta è collegata all’iscrizione alla newsletter Europcar.",
+        "Scadenza e spesa minima non dichiarate nella pagina ufficiale verificata."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "europcar-newsletter-10",
+      "partner": "Europcar",
+      "category": "Auto a noleggio",
+      "title": "10% sul primo noleggio con la newsletter",
+      "description": "Sconto del 10% sul primo noleggio per chi si iscrive alla newsletter Europcar.",
+      "discount_label": "-10% primo noleggio",
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=7629&awinaffid=2921903&campaign=Europcar+IT&ued=https%3A%2F%2Fwww.europcar.it%2Fit-it",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/europcar.svg",
+      "image_alt": "Europcar",
+      "source_label": "Pagina ufficiale Europcar newsletter"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [],
+      "terms": [
+        "L’offerta richiede una polizza per un adulto.",
+        "Leggi sempre massimali, franchigie, esclusioni e condizioni sanitarie prima di acquistare.",
+        "Scadenza non dichiarata nella pagina ufficiale verificata."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "columbus-figli-gratis",
+      "partner": "Columbus Assicurazioni",
+      "category": "Assicurazioni",
+      "title": "Figli fino a 18 anni gratis",
+      "description": "I figli fino a 18 anni viaggiano gratis quando sono inclusi con una polizza Columbus per un adulto.",
+      "discount_label": "Figli gratis",
+      "affiliate_url": "https://clk.tradedoubler.com/click?p=76623&a=3493074",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/columbus.svg",
+      "image_alt": "Columbus Assicurazioni",
+      "source_label": "Pagina ufficiale Columbus Assicurazioni"
+    },
+    {
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "codes": [],
+      "terms": [
+        "Richiede l’accesso con un account One Key.",
+        "Valido solo su hotel e pacchetti selezionati; lo sconto effettivo varia.",
+        "Beneficio permanente per i membri, non una promozione a tempo determinato."
+      ],
+      "featured": false,
+      "verified_at": "2026-12-24T13:00:00+01:00",
+      "id": "expedia-one-key-member-prices",
+      "partner": "Expedia",
+      "category": "Hotel e pacchetti",
+      "title": "One Key Member Prices dal 10%",
+      "description": "Prezzi riservati ai membri One Key, con sconti dal 10% su una selezione di hotel e pacchetti.",
+      "discount_label": "Dal -10%",
+      "affiliate_url": "https://expedia.stay22.com/orizzontiviaggi/-g3qmbXoky",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
+      "image_alt": "Expedia",
+      "source_label": "Pagina ufficiale Expedia One Key"
+    }
+  ]
+}
