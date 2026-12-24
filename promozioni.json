@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T14:08:00+01:00",
-  "verified_at": "2026-12-24T14:08:00+01:00",
+  "updated_at": "2026-12-24T14:55:00+01:00",
+  "verified_at": "2026-12-24T14:55:00+01:00",
   "promotions": [
     {
       "starts_at": null,
@@ -115,6 +115,10 @@
         {
           "code": "PackSaily15",
           "label": "Primo acquisto in app"
+        },
+        {
+          "code": "ORIZZONTIVIAGGI",
+          "label": "Codice Orizzonti Viaggi"
         }
       ],
       "terms": [
@@ -122,17 +126,17 @@
         "Scadenza e spesa minima non dichiarate nella pagina ufficiale verificata."
       ],
       "featured": false,
-      "verified_at": "2026-12-24T13:00:00+01:00",
+      "verified_at": "2026-12-24T14:55:00+01:00",
       "id": "saily-packsaily15",
       "partner": "Saily",
       "category": "eSIM",
       "title": "15% sul primo acquisto in app Saily",
       "description": "Sconto sul primo acquisto di una eSIM effettuato nell’app Saily.",
       "discount_label": "-15%",
-      "affiliate_url": "https://saily.com/orizzontiviaggi",
+      "affiliate_url": "https://go.saily.site/aff_c?offer_id=101&aff_id=1140",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/saily.svg",
       "image_alt": "Saily",
-      "source_label": "Pagina ufficiale Saily coupon"
+      "source_label": "Pannello affiliato Saily"
     },
     {
       "starts_at": null,
@@ -485,11 +489,11 @@
         "Usa il codice nell’app GetYourGuide e verifica lo sconto prima di pagare.",
         "Scadenza non dichiarata; alcune attività possono essere escluse."
       ],
-      "affiliate_url": "https://www.getyourguide.com/?partner_id=EGEAXKM&utm_medium=online_publisher",
+      "affiliate_url": "https://gyg.me/orizzontiviaggi-app",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/getyourguide.svg",
       "image_alt": "GetYourGuide",
-      "source_label": "Codice Orizzonti Viaggi pubblicato sul sito",
-      "verified_at": "2026-12-24T14:02:00+01:00",
+      "source_label": "Pannello affiliato GetYourGuide",
+      "verified_at": "2026-12-24T14:55:00+01:00",
       "featured": false
     },
     {
@@ -584,6 +588,569 @@
       "image_alt": "Booking.com",
       "source_label": "Offerte pubbliche Booking.com verificate il 24 dicembre 2026",
       "verified_at": "2026-12-24T14:08:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "klook-codici-europa-2026",
+      "partner": "Klook",
+      "category": "Attrazioni",
+      "title": "Codici Klook Europa e trasporti",
+      "description": "Sconti su attrazioni europee selezionate, trasporti, treni e crociere selezionate su Klook.",
+      "discount_label": "fino a -10%",
+      "codes": [
+        {
+          "code": "EUATT5OFF1022",
+          "label": "Attrazioni Europa selezionate -5%"
+        },
+        {
+          "code": "ALLEUMOB5",
+          "label": "Trasporti Europa/UK -5%"
+        },
+        {
+          "code": "RAIL4ALL",
+          "label": "Biglietti treno -10%"
+        },
+        {
+          "code": "KLKCRUISEDEC8",
+          "label": "Crociere selezionate -8%"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-01-08T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro le date indicate per ciascun codice",
+      "travel_period": null,
+      "terms": [
+        "EUATT5OFF1022 e KLKCRUISEDEC8 scadono il 31 dicembre 2026.",
+        "RAIL4ALL scade il 1 gennaio 2027.",
+        "ALLEUMOB5 va riscattato entro l’8 gennaio 2027 ed è valido 10 giorni dal riscatto.",
+        "Valido solo sui prodotti selezionati indicati da Klook."
+      ],
+      "affiliate_url": "https://affiliate.klook.com/redirect?aid=146975&aff_adid=1703301&k_site=https%3A%2F%2Fwww.klook.com%2F",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/klook.svg",
+      "image_alt": "Klook",
+      "source_label": "Pannello affiliato Klook",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "airhelp-travelpass-ahtp5-2026",
+      "partner": "AirHelp",
+      "category": "Assicurazioni e assistenza",
+      "title": "5% su TravelPass by AirHelp",
+      "description": "Sconto sui piani TravelPass Silver, Gold e Platinum.",
+      "discount_label": "-5%",
+      "codes": [
+        {
+          "code": "AHTP5",
+          "label": "TravelPass Silver, Gold e Platinum"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 dicembre 2026",
+      "travel_period": null,
+      "terms": [
+        "Valido sui piani TravelPass Silver, Gold e Platinum.",
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.airhelp.com/en-int/airhelp-plus/?a_aid=65cf6a0ed8e8a&a_cid=2dcd1d07&chan=link",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airhelp.svg",
+      "image_alt": "AirHelp",
+      "source_label": "Pannello affiliato AirHelp",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "airhelp-travelpass-travelpayouts-2026",
+      "partner": "AirHelp",
+      "category": "Assicurazioni e assistenza",
+      "title": "9% su TravelPass dal link",
+      "description": "Sconto sui piani TravelPass Silver, Gold e Platinum seguendo il link: il codice viene rivelato nella pagina intermedia.",
+      "discount_label": "-9%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 dicembre 2026",
+      "travel_period": null,
+      "terms": [
+        "Segui il link per rivelare il codice.",
+        "Valido sui piani TravelPass Silver, Gold e Platinum.",
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://airhelp.tpx.lt/hmCeT1iZ",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airhelp.svg",
+      "image_alt": "AirHelp",
+      "source_label": "Pannello Travelpayouts",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "loltravel-giordania-5-2027",
+      "partner": "lol.travel",
+      "category": "Tour",
+      "title": "5% sui tour di gruppo in Giordania",
+      "description": "Sconto sui tour di gruppo lol.travel in Giordania.",
+      "discount_label": "-5%",
+      "codes": [
+        {
+          "code": "LOLJORDAN5",
+          "label": "Tour di gruppo in Giordania"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-03-31T23:59:59+02:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 marzo 2027",
+      "travel_period": null,
+      "terms": [
+        "Valido sui tour di gruppo in Giordania.",
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://clk.tradedoubler.com/click?p=251211&a=3493074&g=26296096",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/loltravel.svg",
+      "image_alt": "lol.travel",
+      "source_label": "Pannello Tradedoubler",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "omio-studenti-2026",
+      "partner": "Omio",
+      "category": "Trasporti",
+      "title": "Omio studenti fino al 10%",
+      "description": "Per studenti verificati con Student Beans: 10% sul primo acquisto in app per nuovi utenti studenti, poi 5% sugli acquisti successivi.",
+      "discount_label": "fino a -10%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Serve la verifica studente Student Beans.",
+        "Lo sconto si applica a un acquisto fino a 80 €.",
+        "Non cumulabile con altre promozioni."
+      ],
+      "affiliate_url": "https://omio.sjv.io/c/7384739/2927570/7385",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
+      "image_alt": "Omio",
+      "source_label": "Pannello Impact",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "holafly-orizzontiviaggi",
+      "partner": "Holafly",
+      "category": "eSIM",
+      "title": "Codice Holafly Orizzonti Viaggi",
+      "description": "Codice assegnato a Orizzonti Viaggi nel pannello affiliato: controlla lo sconto applicato nel carrello prima di pagare.",
+      "discount_label": "Codice",
+      "codes": [
+        {
+          "code": "ORIZZONTIVIAGGI",
+          "label": "Codice Orizzonti Viaggi"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Il pannello non dichiara una percentuale fissa.",
+        "Controlla lo sconto applicato prima di pagare."
+      ],
+      "affiliate_url": "https://holafly.sjv.io/c/7384739/3920145/24764",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly.svg",
+      "image_alt": "Holafly",
+      "source_label": "Pannello Impact",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "agoda-christmas-sale-2026",
+      "partner": "Agoda",
+      "category": "Hotel",
+      "title": "Agoda Christmas Sale fino al 75%",
+      "description": "Saldi natalizi Agoda su hotel selezionati, senza codice.",
+      "discount_label": "fino a -75%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": "2027-01-04T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 4 gennaio 2027",
+      "travel_period": null,
+      "terms": [
+        "Sconto su strutture e date selezionate.",
+        "Il prezzo finale dipende da hotel, date e disponibilità."
+      ],
+      "affiliate_url": "https://www.jdoqocy.com/click-101771908-17400248",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
+      "image_alt": "Agoda",
+      "source_label": "Pannello CJ.com",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "vueling-italia-23-2027",
+      "partner": "Vueling",
+      "category": "Voli",
+      "title": "23 € di sconto su voli Vueling Italia",
+      "description": "Sconto su voli selezionati Vueling per il mercato Italia, senza codice.",
+      "discount_label": "-23 €",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": "2027-01-05T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Prenota entro il 5 gennaio 2027",
+      "travel_period": "Viaggia dal 12 gennaio al 25 marzo 2027",
+      "terms": [
+        "Valido su voli selezionati.",
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.anrdoezrs.net/click-101771908-17400445",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/vueling.svg",
+      "image_alt": "Vueling",
+      "source_label": "Pannello CJ.com",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "trip-cina-inverno-2027",
+      "partner": "Trip.com",
+      "category": "Hotel e attrazioni",
+      "title": "Trip.com Cina inverno fino al 50%",
+      "description": "Campagna Trip.com Discover China’s Winter Wonderland su offerte selezionate, senza codice.",
+      "discount_label": "fino a -50%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": "2027-01-14T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 14 gennaio 2027",
+      "travel_period": null,
+      "terms": [
+        "Valido su offerte selezionate in Cina.",
+        "Controlla prezzo finale e condizioni prima di pagare."
+      ],
+      "affiliate_url": "https://www.trip.com/t/2bUky7K9bV2",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/trip.svg",
+      "image_alt": "Trip.com",
+      "source_label": "Pannello affiliato Trip.com",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "trip-swisspass-5-2026",
+      "partner": "Trip.com",
+      "category": "Trasporti",
+      "title": "5% sullo Swiss Travel Pass",
+      "description": "Sconto Trip.com sullo Swiss Travel Pass, senza codice.",
+      "discount_label": "-5%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 dicembre 2026",
+      "travel_period": null,
+      "terms": [
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.trip.com/t/2bUky7K9bV2",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/trip.svg",
+      "image_alt": "Trip.com",
+      "source_label": "Pannello affiliato Trip.com",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "gigsky-15-2027",
+      "partner": "GigSky",
+      "category": "eSIM",
+      "title": "15% su GigSky dal link",
+      "description": "Sconto su tutto il sito GigSky seguendo il link: il codice viene rivelato nella pagina intermedia.",
+      "discount_label": "-15%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": "2027-02-28T23:59:59+01:00",
+      "min_spend": "4 USD",
+      "booking_period": "Entro il 28 febbraio 2027",
+      "travel_period": null,
+      "terms": [
+        "Esclusi piani Inflight e North Sea.",
+        "Ordine minimo 4 USD o equivalente; massimo 1 ordine per utente.",
+        "Segui il link per rivelare il codice."
+      ],
+      "affiliate_url": "https://gigsky.tpx.lt/RlN6aDgw",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/gigsky.svg",
+      "image_alt": "GigSky",
+      "source_label": "Pannello Travelpayouts",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "klook-year-end-2026",
+      "partner": "Klook",
+      "category": "Attrazioni",
+      "title": "Klook Year-End fino al 50%",
+      "description": "Saldi di fine anno Klook su esperienze selezionate.",
+      "discount_label": "fino a -50%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 dicembre 2026",
+      "travel_period": null,
+      "terms": [
+        "Valido su esperienze selezionate.",
+        "Alcuni codici nel foglio ufficiale hanno date diverse: controlla la pagina dell’offerta."
+      ],
+      "affiliate_url": "https://klook.tpx.lt/Ft37ExiI",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/klook.svg",
+      "image_alt": "Klook",
+      "source_label": "Pannello Travelpayouts",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "tiqets-christmas5-2026",
+      "partner": "Tiqets",
+      "category": "Attrazioni",
+      "title": "5% sulle attrazioni invernali Tiqets",
+      "description": "Sconto sulle attrazioni invernali Tiqets.",
+      "discount_label": "-5%",
+      "codes": [
+        {
+          "code": "CHRISTMAS5",
+          "label": "Attrazioni invernali"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-01-03T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 3 gennaio 2027",
+      "travel_period": null,
+      "terms": [
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fen%2F",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
+      "image_alt": "Tiqets",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": true
+    },
+    {
+      "id": "leonardo-evian2026",
+      "partner": "Leonardo Hotels",
+      "category": "Hotel",
+      "title": "20% a Évian + bottiglia di vino",
+      "description": "20% sulla migliore tariffa disponibile all’Hotel Évian-les-Bains by Leonardo Hotels e bottiglia di vino in omaggio soggetta a disponibilità.",
+      "discount_label": "-20%",
+      "codes": [
+        {
+          "code": "EVIAN2026",
+          "label": "Hotel Évian-les-Bains"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-01-04T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 4 gennaio 2027",
+      "travel_period": "Soggiorno entro il 4 gennaio 2027",
+      "terms": [
+        "Prenota e soggiorna entro il 4 gennaio 2027.",
+        "Bottiglia di vino soggetta a disponibilità.",
+        "Si applica la politica di cancellazione di tre giorni indicata da Leonardo Hotels."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=49423&awinaffid=2921903&ued=https%3A%2F%2Fwww.leonardo-hotels.it%2Fevian-les-bains%2Fhotel-evian-les-bains-by-leonardo-hotels%3FpromoCode%3DEVIAN2026",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/leonardo.svg",
+      "image_alt": "Leonardo Hotels",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "leonardo-garda20-2027",
+      "partner": "Leonardo Hotels",
+      "category": "Hotel",
+      "title": "20% sul Lago di Garda",
+      "description": "Sconto Leonardo Hotels sul Lago di Garda.",
+      "discount_label": "-20%",
+      "codes": [
+        {
+          "code": "LEOGARDA20",
+          "label": "Lago di Garda"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-01-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 gennaio 2027",
+      "travel_period": null,
+      "terms": [
+        "Controlla date, tariffa e cancellazione prima di prenotare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=49423&awinaffid=2921903&ued=https%3A%2F%2Fwww.leonardo-hotels.it%2Flake-garda%2Fleonardo-hotel-lago-di-garda-wellness-and-spa",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/leonardo.svg",
+      "image_alt": "Leonardo Hotels",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "tiqets-transfers5-2027",
+      "partner": "Tiqets",
+      "category": "Trasporti",
+      "title": "5% sui transfer Tiqets",
+      "description": "Sconto sui transfer prenotati su Tiqets.",
+      "discount_label": "-5%",
+      "codes": [
+        {
+          "code": "TRANSFERS5",
+          "label": "Transfer"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-01-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": "Entro il 31 gennaio 2027",
+      "travel_period": null,
+      "terms": [
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fen%2Fenjoy-10-off-your-transfer-pc5196%2F%3Fgroupby%3Dcountry",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
+      "image_alt": "Tiqets",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "tiqets-codici-musei-parchi-zoo",
+      "partner": "Tiqets",
+      "category": "Attrazioni",
+      "title": "Codici Tiqets musei, parchi e zoo",
+      "description": "Sconti Tiqets su musei, parchi divertimento e zoo in tutto il mondo.",
+      "discount_label": "fino a -6%",
+      "codes": [
+        {
+          "code": "TIQETSMUSEUMS",
+          "label": "Musei -6%"
+        },
+        {
+          "code": "5OFFPARKS",
+          "label": "Parchi divertimento -5%"
+        },
+        {
+          "code": "5OFFZOO",
+          "label": "Zoo -5%"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2028-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Valido sui prodotti indicati per ciascun codice.",
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=12427&awinaffid=2921903&ued=https%3A%2F%2Fwww.tiqets.com%2Fit%2Fattrazioni-italia-z50109%2F",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/tiqets.svg",
+      "image_alt": "Tiqets",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "wanderly-esim-10",
+      "partner": "Wanderly eSIM",
+      "category": "eSIM",
+      "title": "10% sulle eSIM Wanderly",
+      "description": "Sconto sulla prima eSIM Wanderly o su qualsiasi piano eSIM Wanderly.",
+      "discount_label": "-10%",
+      "codes": [
+        {
+          "code": "WELCOME10",
+          "label": "Prima eSIM"
+        },
+        {
+          "code": "SAVE10",
+          "label": "Qualsiasi piano eSIM"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2028-01-01T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=132005&awinaffid=2921903&campaign=wanderly+always-on&ued=https%3A%2F%2Fgetwanderly.com%2F",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/wanderly.svg",
+      "image_alt": "Wanderly eSIM",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "esimprime-10",
+      "partner": "eSIM Prime",
+      "category": "eSIM",
+      "title": "10% sulle eSIM da viaggio",
+      "description": "Sconto su tutte le eSIM da viaggio eSIM Prime.",
+      "discount_label": "-10%",
+      "codes": [
+        {
+          "code": "eSIMPRIME10",
+          "label": "Tutte le eSIM da viaggio"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=131908&awinaffid=2921903&ued=https%3A%2F%2Fesimprime.com%2F",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/esimprime.svg",
+      "image_alt": "eSIM Prime",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "sunsy-esim-10",
+      "partner": "Sunsy",
+      "category": "eSIM",
+      "title": "10% sulla prima eSIM Sunsy",
+      "description": "Sconto sulla prima eSIM Sunsy.",
+      "discount_label": "-10%",
+      "codes": [
+        {
+          "code": "WELCOME10",
+          "label": "Prima eSIM"
+        }
+      ],
+      "starts_at": null,
+      "expires_at": "2027-12-31T23:59:59+01:00",
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=131739&awinaffid=2921903&ued=https%3A%2F%2Fesimforu.app%2F%3Fref%3DWELCOME10",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/sunsy.svg",
+      "image_alt": "Sunsy",
+      "source_label": "Pannello Awin",
+      "verified_at": "2026-12-24T14:55:00+01:00",
       "featured": false
     }
   ]
