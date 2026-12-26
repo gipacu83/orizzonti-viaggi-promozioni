@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T13:10:00+01:00",
-  "verified_at": "2026-12-25T13:10:00+01:00",
+  "updated_at": "2026-12-26T13:05:00+01:00",
+  "verified_at": "2026-12-26T13:05:00+01:00",
   "promotions": [
     {
       "starts_at": null,
@@ -316,7 +316,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/getyourguide.svg",
       "image_alt": "GetYourGuide",
       "source_label": "Pannello affiliato GetYourGuide",
-      "verified_at": "2026-12-25T13:10:00+01:00",
+      "verified_at": "2026-12-26T13:05:00+01:00",
       "featured": false
     },
     {
@@ -362,25 +362,25 @@
       "id": "booking-genius-late-escape",
       "partner": "Booking.com",
       "category": "Hotel",
-      "title": "Genius e offerte Late Escape senza codice",
-      "description": "Booking.com non usa codici da digitare: gli sconti compaiono sulle strutture aderenti con Genius, offerte stagionali/Late Escape e tariffe app.",
-      "discount_label": "Sconti sulle strutture",
+      "title": "Booking.com: Fine Anno -15% o più e Genius, senza codice",
+      "description": "Booking.com non usa codici da digitare: Offerta di Fine Anno con risparmio del 15% o più prenotando entro il 7 gennaio 2027, Offerte di Inizio 2027 per soggiorni 1 gennaio-1 aprile 2027 e sconti Genius dal 10% sulle strutture aderenti.",
+      "discount_label": "-15% o più",
       "codes": [],
       "starts_at": null,
       "expires_at": null,
       "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
+      "booking_period": "Offerta di Fine Anno: prenota entro il 7 gennaio 2027",
+      "travel_period": "Offerte di Inizio 2027: soggiorni 1 gennaio-1 aprile 2027",
       "terms": [
-        "Accedi con il tuo account Booking.com per vedere prezzi Genius e offerte riservate.",
-        "Cerca i badge di sconto sulle strutture aderenti e confronta sempre il prezzo finale con cancellazione e tasse.",
-        "Scadenza e percentuale variano per struttura e periodo; verifica prima di prenotare."
+        "Nessun codice: accedi con il tuo account Booking.com per vedere prezzi Genius e offerte riservate.",
+        "Offerta di Fine Anno: risparmia il 15% o più sulle strutture aderenti, prenotazione entro il 7 gennaio 2027.",
+        "Confronta sempre prezzo finale, tasse e condizioni di cancellazione prima di prenotare."
       ],
       "affiliate_url": "https://booking.stay22.com/orizzontiviaggi/FqMwYF801p",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/booking.svg",
       "image_alt": "Booking.com",
-      "source_label": "Offerte pubbliche Booking.com verificate il 24 dicembre 2026",
-      "verified_at": "2026-12-25T13:10:00+01:00",
+      "source_label": "Pagine ufficiali offerte Booking.com verificate il 26 dicembre 2026",
+      "verified_at": "2026-12-26T13:05:00+01:00",
       "featured": false
     },
     {
@@ -1052,24 +1052,24 @@
       "partner": "Agoda",
       "category": "Hotel",
       "title": "Coupon Agoda fino all'8% sulla pagina offerte",
-      "description": "Coupon pubblici sulla pagina offerte Agoda: fino al 5% (sconto massimo 30 USD) e 8% (sconto massimo 40 USD, spesa minima 102 USD), da riscattare su Agoda.",
+      "description": "Coupon pubblici sulla pagina offerte Agoda: 5% (sconto massimo 30 €) e 8% (sconto massimo 40 €, spesa minima 102 €), da riscattare su Agoda.",
       "discount_label": "fino a -8% coupon",
       "codes": [],
       "starts_at": null,
       "expires_at": null,
-      "min_spend": "102 USD per il coupon 8%; nessuna spesa minima indicata per il coupon 5%",
+      "min_spend": "102 € per il coupon 8%; nessuna spesa minima indicata per il coupon 5%",
       "booking_period": null,
       "travel_period": null,
       "terms": [
         "Il codice esatto non è mostrato nella scheda: il coupon va riscattato/applicato su Agoda seguendo il link.",
-        "Il 25 dicembre 2026 la pagina indicava scadenza tra 3 giorni per entrambi i coupon; ora esatta non dichiarata.",
-        "Importi in USD; verifica che lo sconto risulti nel prezzo finale prima di pagare."
+        "Il 26 dicembre 2026 la pagina indicava ancora scadenza tra 3 giorni per entrambi i coupon; data e ora esatte non dichiarate.",
+        "Verifica che lo sconto risulti nel prezzo finale prima di pagare."
       ],
       "affiliate_url": "https://www.jdoqocy.com/click-101771908-17400248",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
-      "source_label": "Pagina ufficiale Agoda deals verificata il 25 dicembre 2026",
-      "verified_at": "2026-12-25T13:10:00+01:00",
+      "source_label": "Pagina ufficiale Agoda deals verificata il 26 dicembre 2026",
+      "verified_at": "2026-12-26T13:05:00+01:00",
       "featured": true
     },
     {
@@ -1087,14 +1087,15 @@
       "travel_period": "Weekend su strutture selezionate (esempi 1-3 gennaio 2027)",
       "terms": [
         "Nessun codice: i prezzi mostrati sono già scontati sulle strutture aderenti.",
-        "Scadenza di prenotazione e spesa minima non dichiarate nella pagina ufficiale verificata.",
+        "Scadenza di prenotazione e spesa minima non dichiarate nella pagina ufficiale verificata il 26 dicembre 2026.",
+        "Nella pagina offerte Expedia erano mostrati anche sconti membri del 25% o più per soggiorni 29-31 gennaio 2027.",
         "Confronta sempre prezzo finale, tasse e condizioni di cancellazione prima di prenotare."
       ],
       "affiliate_url": "https://expedia.stay22.com/orizzontiviaggi/-g3qmbXoky",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
       "image_alt": "Expedia",
-      "source_label": "Pagina ufficiale offerte weekend Expedia verificata il 25 dicembre 2026",
-      "verified_at": "2026-12-25T13:10:00+01:00",
+      "source_label": "Pagine ufficiali Expedia verificate il 26 dicembre 2026",
+      "verified_at": "2026-12-26T13:05:00+01:00",
       "featured": true
     }
   ]
