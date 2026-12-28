@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T13:20:00+01:00",
-  "verified_at": "2026-12-27T13:20:00+01:00",
+  "updated_at": "2026-12-28T13:05:00+01:00",
+  "verified_at": "2026-12-28T13:05:00+01:00",
   "promotions": [
     {
       "starts_at": null,
@@ -208,7 +208,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
       "image_alt": "Expedia",
       "source_label": "Pagina ufficiale Expedia One Key",
-      "verified_at": "2026-12-25T13:10:00+01:00",
+      "verified_at": "2026-12-28T13:05:00+01:00",
       "featured": false
     },
     {
@@ -380,17 +380,17 @@
       "affiliate_url": "https://booking.stay22.com/orizzontiviaggi/FqMwYF801p",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/booking.svg",
       "image_alt": "Booking.com",
-      "source_label": "Pagine ufficiali offerte Booking.com verificate il 27 dicembre 2026",
-      "verified_at": "2026-12-27T13:20:00+01:00",
+      "source_label": "Pagine ufficiali offerte Booking.com verificate il 28 dicembre 2026",
+      "verified_at": "2026-12-28T13:05:00+01:00",
       "featured": false
     },
     {
       "id": "klook-codici-europa-2026",
       "partner": "Klook",
       "category": "Attrazioni",
-      "title": "Codici Klook Europa e trasporti",
-      "description": "Sconti su attrazioni europee selezionate, trasporti, treni e crociere selezionate su Klook.",
-      "discount_label": "fino a -10%",
+      "title": "Codici Klook Europa, trasporti ed eSIM",
+      "description": "Sconti su attrazioni europee selezionate, trasporti, treni, crociere selezionate ed eSIM Klook.",
+      "discount_label": "fino a -50%",
       "codes": [
         {
           "code": "EUATT5OFF1022",
@@ -415,6 +415,12 @@
           "label": "Crociere selezionate -8%",
           "expires_at": "2026-12-31T23:59:59+01:00",
           "starts_at": null
+        },
+        {
+          "code": "KLOOKESIM99",
+          "label": "eSIM Klook -50%",
+          "expires_at": "2026-12-31T23:59:59+01:00",
+          "starts_at": null
         }
       ],
       "starts_at": null,
@@ -423,7 +429,7 @@
       "booking_period": null,
       "travel_period": null,
       "terms": [
-        "EUATT5OFF1022 e KLKCRUISEDEC8 scadono il 31 dicembre 2026.",
+        "EUATT5OFF1022, KLKCRUISEDEC8 e KLOOKESIM99 scadono il 31 dicembre 2026.",
         "RAIL4ALL scade il 1 gennaio 2027.",
         "ALLEUMOB5 va riscattato entro l’8 gennaio 2027 ed è valido 10 giorni dal riscatto.",
         "Valido solo sui prodotti selezionati indicati da Klook."
@@ -431,8 +437,8 @@
       "affiliate_url": "https://affiliate.klook.com/redirect?aid=146975&aff_adid=1703301&k_site=https%3A%2F%2Fwww.klook.com%2F",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/klook.svg",
       "image_alt": "Klook",
-      "source_label": "Pannello affiliato Klook",
-      "verified_at": "2026-12-24T14:55:00+01:00",
+      "source_label": "Pannello affiliato Klook verificato il 28 dicembre 2026",
+      "verified_at": "2026-12-28T13:05:00+01:00",
       "featured": true
     },
     {
@@ -807,12 +813,6 @@
           "starts_at": null
         },
         {
-          "code": "26JOY10",
-          "label": "Newsletter Holafly",
-          "expires_at": "2026-12-27T23:59:59+01:00",
-          "starts_at": "2026-12-24T02:01:15+01:00"
-        },
-        {
           "code": "ORIZZONTIVIAGGI",
           "label": "Codice Orizzonti Viaggi",
           "expires_at": null,
@@ -823,9 +823,7 @@
       "terms": [
         "È possibile usare un solo codice per acquisto.",
         "Scadenza e spesa minima non dichiarate nelle pagine ufficiali verificate.",
-        "Offerta valida per tutte le destinazioni fino al 27 dicembre 2026.",
         "Per gli Holafly Plans lo sconto si applica solo al primo ciclo di fatturazione, non ai rinnovi automatici.",
-        "Codice comunicato nella newsletter Holafly; verifica lo sconto nel carrello prima di pagare.",
         "Il pannello non dichiara una percentuale fissa.",
         "Controlla lo sconto applicato prima di pagare."
       ],
@@ -1052,50 +1050,25 @@
       "id": "agoda-coupon-deals-2026",
       "partner": "Agoda",
       "category": "Hotel",
-      "title": "Coupon Agoda fino al 12% sulla pagina offerte",
-      "description": "Coupon pubblici sulla pagina offerte Agoda da riscattare su Agoda: hotel 5% (massimo 30 €) e 8% (massimo 40 €, spesa minima 102 €), voli 10% (massimo 15 €, spesa minima 102 €), attività 10% (massimo 6 €, spesa minima 30 €), transfer aeroportuali 10% (massimo 6 €) e primo acquisto in app 12% (massimo 12 €).",
-      "discount_label": "fino a -12% coupon",
+      "title": "Coupon Agoda hotel fino all’8% sulla pagina offerte",
+      "description": "Coupon pubblici sulla pagina offerte Agoda da riscattare su Agoda: hotel 5% (massimo 30 €) e 8% (massimo 40 €, spesa minima 102 €) su strutture selezionate. Altri coupon hotel 10%/15% con limiti e minimi indicati in pagina, senza codice testuale pubblico.",
+      "discount_label": "fino a -8% coupon hotel",
       "codes": [],
       "starts_at": null,
       "expires_at": null,
-      "min_spend": "102 € per hotel 8% e voli 10%; 30 € per attività 10%; nessuna spesa minima indicata per gli altri coupon",
+      "min_spend": "102 € per hotel 8%; nessuna spesa minima indicata per hotel 5%",
       "booking_period": null,
       "travel_period": null,
       "terms": [
         "Il codice esatto non è mostrato nella scheda: il coupon va riscattato/applicato su Agoda seguendo il link.",
-        "Il 27 dicembre 2026 la pagina indicava scadenza tra 3 giorni per i coupon hotel, attività, transfer e app, e tra 18 giorni per il coupon voli; data e ora esatte non dichiarate.",
+        "Il 28 dicembre 2026 la pagina indicava scadenza tra 3 giorni per i coupon hotel; data e ora esatte non dichiarate.",
         "Verifica che lo sconto risulti nel prezzo finale prima di pagare."
       ],
       "affiliate_url": "https://www.jdoqocy.com/click-101771908-17400248",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
-      "source_label": "Pagina ufficiale Agoda deals verificata il 27 dicembre 2026",
-      "verified_at": "2026-12-27T13:20:00+01:00",
-      "featured": true
-    },
-    {
-      "id": "expedia-weekend-20-2026",
-      "partner": "Expedia",
-      "category": "Hotel e pacchetti",
-      "title": "Weekend Expedia: minimo -20% su strutture selezionate",
-      "description": "Offerte weekend Expedia con sconto automatico minimo del 20% su strutture selezionate, senza codice.",
-      "discount_label": "minimo -20% weekend",
-      "codes": [],
-      "starts_at": null,
-      "expires_at": null,
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": "Weekend su strutture selezionate (esempi 1-3 gennaio 2027)",
-      "terms": [
-        "Nessun codice: i prezzi mostrati sono già scontati sulle strutture aderenti.",
-        "Scadenza di prenotazione e spesa minima non dichiarate nella pagina ufficiale verificata il 27 dicembre 2026.",
-        "Confronta sempre prezzo finale, tasse e condizioni di cancellazione prima di prenotare."
-      ],
-      "affiliate_url": "https://expedia.stay22.com/orizzontiviaggi/-g3qmbXoky",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
-      "image_alt": "Expedia",
-      "source_label": "Pagine ufficiali Expedia verificate il 27 dicembre 2026",
-      "verified_at": "2026-12-27T13:20:00+01:00",
+      "source_label": "Pagina ufficiale Agoda deals verificata il 28 dicembre 2026",
+      "verified_at": "2026-12-28T13:05:00+01:00",
       "featured": true
     },
     {
