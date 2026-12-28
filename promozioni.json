@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-28T13:05:00+01:00",
-  "verified_at": "2026-12-28T13:05:00+01:00",
+  "updated_at": "2026-12-28T19:11:00+01:00",
+  "verified_at": "2026-12-28T19:11:00+01:00",
   "promotions": [
+    {
+      "id": "ita-airways-promo15-2026",
+      "partner": "ITA Airways",
+      "category": "Voli",
+      "title": "15% di sconto sui voli ITA Airways con PROMO15",
+      "description": "15% di sconto (tasse e supplementi esclusi) su tariffe Economy ITA Airways, esclusa la tariffa Basic ove disponibile, per voli in partenza dall'Italia verso destinazioni nazionali, internazionali e intercontinentali.",
+      "discount_label": "-15%",
+      "codes": [
+        {
+          "code": "PROMO15",
+          "label": "Voli ITA Airways Economy -15%",
+          "expires_at": "2026-12-31T17:00:00+01:00",
+          "starts_at": "2026-12-28T10:00:00+01:00"
+        }
+      ],
+      "starts_at": "2026-12-28T10:00:00+01:00",
+      "expires_at": "2026-12-31T17:00:00+01:00",
+      "min_spend": null,
+      "booking_period": "Acquista dalle 10:00 del 28 dicembre alle 17:00 del 31 dicembre 2026",
+      "travel_period": "Vola dal 15 gennaio al 30 giugno 2027, escluso il periodo 22 marzo - 4 aprile 2027",
+      "terms": [
+        "Sconto del 15% sulla tariffa, tasse e supplementi esclusi, su voli operati da ITA Airways in partenza dall'Italia.",
+        "Esclusi i voli verso Belgio, Svizzera, Germania e Giappone e i voli Milano-Alghero e viceversa.",
+        "Non valido per tariffe Basic (ove disponibile), tariffe Giovani e itinerari multitratta; non cumulabile con altre promozioni.",
+        "Controlla che lo sconto compaia prima di pagare."
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=38058&awinaffid=2921903&campaign=&ued=https%3A%2F%2Fad.doubleclick.net%2Fddm%2Fclk%2F550736080%3B358964381%3Bq%3Fhttps%3A%2F%2Fwww.ita-airways.com%2Fit%2Fit%2Flocal-page%2Fspecial-deal-promo15.html%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3DAlwaysOn_IT%26awc%3D%21%21%21awc%21%21%21",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/ita-airways-promo15.svg",
+      "image_alt": "ITA Airways PROMO15 -15%",
+      "source_label": "Newsletter Awin ITA Airways del 28 dicembre 2026",
+      "verified_at": "2026-12-28T19:11:00+01:00",
+      "featured": true
+    },
     {
       "starts_at": null,
       "expires_at": null,
