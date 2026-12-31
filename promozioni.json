@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-30T13:10:00+01:00",
-  "verified_at": "2026-12-30T13:10:00+01:00",
+  "updated_at": "2026-12-31T12:27:00+01:00",
+  "verified_at": "2026-12-31T12:27:00+01:00",
   "promotions": [
     {
       "id": "viaggi-sicuri-etr18-2026",
       "partner": "Viaggi Sicuri",
       "category": "Assicurazioni viaggio",
       "title": "-18% sulla polizza viaggio",
-      "description": "Sconto del 18% sulla prossima polizza viaggio con il codice ETR18, valido solo per 48 ore.",
+      "description": "Sconto del 18% sulla prossima polizza viaggio con il codice ETR18. Nuova newsletter del 31 dicembre 2026: ultime 24 ore di validità.",
       "discount_label": "-18%",
       "codes": [
         {
           "code": "ETR18",
           "label": "Codice sconto",
-          "expires_at": "2026-12-31T10:58:57+01:00"
+          "expires_at": "2027-01-01T11:57:41+01:00"
         }
       ],
-      "starts_at": "2026-12-29T10:58:57+01:00",
-      "expires_at": "2026-12-31T10:58:57+01:00",
+      "starts_at": "2026-12-31T11:57:41+01:00",
+      "expires_at": "2027-01-01T11:57:41+01:00",
       "min_spend": null,
       "booking_period": null,
       "travel_period": null,
       "terms": [
-        "Valido solo per 48 ore dalla newsletter del 29 dicembre 2026"
+        "Ultime 24 ore di validità dalla newsletter del 31 dicembre 2026, ore 11:57"
       ],
       "affiliate_url": "https://clk.tradedoubler.com/click?p=249882&a=3493074&g=21971324",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/viaggisicuri-etr18.svg",
       "image_alt": "Viaggi Sicuri -18% codice ETR18",
-      "source_label": "Newsletter Viaggi Sicuri 29 dicembre 2026",
-      "verified_at": "2026-12-29T11:23:00+01:00",
+      "source_label": "Newsletter Viaggi Sicuri 31 dicembre 2026",
+      "verified_at": "2026-12-31T12:27:00+01:00",
       "featured": true
     },
     {
