@@ -13,10 +13,10 @@ Aggiornare `promozioni.json` ogni giorno alle 13:00 Europe/Rome:
 2. rimuovere le promozioni scadute e quelle non più pubblicabili;
 3. non inserire codici personali, link privati delle newsletter, pixel di tracciamento o credenziali;
 4. usare sempre il link affiliato esatto di Orizzonti Viaggi, mai il link originale della newsletter;
-5. aggiornare `updated_at`, `verified_at` generale e `verified_at` di ogni promozione controllata;
+5. aggiornare `updated_at`, `verified_at` generale e `verified_at` di ogni promozione controllata; `inserted_at` va scritto solo alla prima inserzione e non cambia mai nelle riverifiche;
 6. non inventare scadenze, spese minime o condizioni: usare `null` quando non sono dichiarate.
 
-La pagina nasconde comunque automaticamente le promozioni non ancora iniziate o scadute, usando il fuso `Europe/Rome`, e ordina prima quelle con scadenza più vicina.
+La pagina nasconde comunque automaticamente le promozioni non ancora iniziate o scadute, usando il fuso `Europe/Rome`, e ordina inizialmente per `inserted_at` più recente; il pulsante Promozioni in scadenza riordina per scadenza più vicina.
 
 ## Schema
 
@@ -46,6 +46,7 @@ La pagina nasconde comunque automaticamente le promozioni non ancora iniziate o 
       "image_alt": "Nome partner",
       "source_label": "Pagina ufficiale del partner",
       "verified_at": "2026-12-24T13:00:00+01:00",
+      "inserted_at": "2026-12-24T13:00:00+01:00",
       "featured": false
     }
   ]
