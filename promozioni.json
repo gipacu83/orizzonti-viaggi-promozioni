@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T12:27:00+01:00",
-  "verified_at": "2026-12-31T12:27:00+01:00",
+  "updated_at": "2026-12-31T13:08:00+01:00",
+  "verified_at": "2026-12-31T13:08:00+01:00",
   "promotions": [
     {
       "id": "viaggi-sicuri-etr18-2026",
@@ -55,13 +55,14 @@
         "Sconto del 15% sulla tariffa, tasse e supplementi esclusi, su voli operati da ITA Airways in partenza dall'Italia.",
         "Esclusi i voli verso Belgio, Svizzera, Germania e Giappone e i voli Milano-Alghero e viceversa.",
         "Non valido per tariffe Basic (ove disponibile), tariffe Giovani e itinerari multitratta; non cumulabile con altre promozioni.",
-        "Controlla che lo sconto compaia prima di pagare."
+        "Controlla che lo sconto compaia prima di pagare.",
+        "Pagina ufficiale ITA verificata il 31 dicembre 2026: valida anche su Premium Economy e Business; escluse le destinazioni Maldive e Mauritius secondo i termini in pagina."
       ],
       "affiliate_url": "https://www.awin1.com/cread.php?awinmid=38058&awinaffid=2921903&campaign=&ued=https%3A%2F%2Fad.doubleclick.net%2Fddm%2Fclk%2F550736080%3B358964381%3Bq%3Fhttps%3A%2F%2Fwww.ita-airways.com%2Fit%2Fit%2Flocal-page%2Fspecial-deal-promo15.html%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3DAlwaysOn_IT%26awc%3D%21%21%21awc%21%21%21",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/ita-airways-promo15.svg",
       "image_alt": "ITA Airways PROMO15 -15%",
-      "source_label": "Newsletter Awin ITA Airways del 28 dicembre 2026 e pagina ufficiale ITA Airways verificata il 30 dicembre 2026",
-      "verified_at": "2026-12-30T13:10:00+01:00",
+      "source_label": "Newsletter Awin ITA Airways del 28 dicembre 2026 e pagina ufficiale ITA Airways verificata il 31 dicembre 2026",
+      "verified_at": "2026-12-31T13:08:00+01:00",
       "featured": true
     },
     {
@@ -468,7 +469,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/booking.svg",
       "image_alt": "Booking.com",
       "source_label": "Pagine ufficiali offerte Booking.com verificate il 30 dicembre 2026",
-      "verified_at": "2026-12-30T13:10:00+01:00",
+      "verified_at": "2026-12-31T13:08:00+01:00",
       "featured": false
     },
     {
@@ -587,7 +588,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airhelp.svg",
       "image_alt": "AirHelp",
       "source_label": "Pannello Travelpayouts verificato il 29 dicembre 2026",
-      "verified_at": "2026-12-29T13:10:00+01:00",
+      "verified_at": "2026-12-31T13:08:00+01:00",
       "featured": true
     },
     {
@@ -667,7 +668,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
       "source_label": "Pannello CJ.com",
-      "verified_at": "2026-12-24T14:55:00+01:00",
+      "verified_at": "2026-12-31T13:08:00+01:00",
       "featured": true
     },
     {
@@ -1145,7 +1146,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
       "source_label": "Pagina ufficiale Agoda deals verificata il 30 dicembre 2026",
-      "verified_at": "2026-12-30T13:10:00+01:00",
+      "verified_at": "2026-12-31T13:08:00+01:00",
       "featured": true
     },
     {
@@ -1169,7 +1170,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
       "image_alt": "Expedia",
       "source_label": "Pagina ufficiale Expedia verificata il 30 dicembre 2026",
-      "verified_at": "2026-12-30T13:10:00+01:00",
+      "verified_at": "2026-12-31T13:08:00+01:00",
+      "featured": false
+    },
+    {
+      "id": "agoda-sconti-hotel-selezionati",
+      "partner": "Agoda",
+      "category": "Hotel",
+      "title": "Hotel selezionati fino al 30% in meno",
+      "description": "Sulla pagina offerte Agoda: hotel internazionali selezionati fino al 30% in meno, hotel locali fino al 25% e ribassi a tempo limitato fino al 15% su hotel selezionati, senza codice.",
+      "discount_label": "Fino a -30%",
+      "codes": [],
+      "starts_at": null,
+      "expires_at": null,
+      "min_spend": null,
+      "booking_period": null,
+      "travel_period": null,
+      "terms": [
+        "Non serve un codice: lo sconto riguarda solo gli hotel selezionati mostrati nella pagina offerte Agoda.",
+        "Scadenza non dichiarata nella pagina ufficiale verificata il 31 dicembre 2026; controlla il prezzo finale prima di prenotare."
+      ],
+      "affiliate_url": "https://www.jdoqocy.com/click-101771908-17400248",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
+      "image_alt": "Agoda",
+      "source_label": "Pagina ufficiale Agoda deals verificata il 31 dicembre 2026",
+      "verified_at": "2026-12-31T13:08:00+01:00",
       "featured": false
     }
   ]
