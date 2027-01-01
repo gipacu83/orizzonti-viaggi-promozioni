@@ -1,72 +1,7 @@
 {
-  "updated_at": "2026-12-31T13:08:00+01:00",
-  "verified_at": "2026-12-31T13:08:00+01:00",
+  "updated_at": "2027-01-01T13:08:00+01:00",
+  "verified_at": "2027-01-01T13:08:00+01:00",
   "promotions": [
-    {
-      "id": "viaggi-sicuri-etr18-2026",
-      "partner": "Viaggi Sicuri",
-      "category": "Assicurazioni viaggio",
-      "title": "-18% sulla polizza viaggio",
-      "description": "Sconto del 18% sulla prossima polizza viaggio con il codice ETR18. Nuova newsletter del 31 dicembre 2026: ultime 24 ore di validità.",
-      "discount_label": "-18%",
-      "codes": [
-        {
-          "code": "ETR18",
-          "label": "Codice sconto",
-          "expires_at": "2027-01-01T11:57:41+01:00"
-        }
-      ],
-      "starts_at": "2026-12-31T11:57:41+01:00",
-      "expires_at": "2027-01-01T11:57:41+01:00",
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
-      "terms": [
-        "Ultime 24 ore di validità dalla newsletter del 31 dicembre 2026, ore 11:57"
-      ],
-      "affiliate_url": "https://clk.tradedoubler.com/click?p=249882&a=3493074&g=21971324",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/viaggisicuri-etr18.svg",
-      "image_alt": "Viaggi Sicuri -18% codice ETR18",
-      "source_label": "Newsletter Viaggi Sicuri 31 dicembre 2026",
-      "verified_at": "2026-12-31T12:27:00+01:00",
-      "inserted_at": "2026-12-31T11:57:41+01:00",
-      "featured": true
-    },
-    {
-      "id": "ita-airways-promo15-2026",
-      "partner": "ITA Airways",
-      "category": "Voli",
-      "title": "15% di sconto sui voli ITA Airways con PROMO15",
-      "description": "15% di sconto (tasse e supplementi esclusi) su tariffe Economy ITA Airways, esclusa la tariffa Basic ove disponibile, per voli in partenza dall'Italia verso destinazioni nazionali, internazionali e intercontinentali.",
-      "discount_label": "-15%",
-      "codes": [
-        {
-          "code": "PROMO15",
-          "label": "Voli ITA Airways Economy -15%",
-          "expires_at": "2026-12-31T17:00:00+01:00",
-          "starts_at": "2026-12-28T10:00:00+01:00"
-        }
-      ],
-      "starts_at": "2026-12-28T10:00:00+01:00",
-      "expires_at": "2026-12-31T17:00:00+01:00",
-      "min_spend": null,
-      "booking_period": "Acquista dalle 10:00 del 28 dicembre alle 17:00 del 31 dicembre 2026",
-      "travel_period": "Vola dal 15 gennaio al 30 giugno 2027, escluso il periodo 22 marzo - 4 aprile 2027",
-      "terms": [
-        "Sconto del 15% sulla tariffa, tasse e supplementi esclusi, su voli operati da ITA Airways in partenza dall'Italia.",
-        "Esclusi i voli verso Belgio, Svizzera, Germania e Giappone e i voli Milano-Alghero e viceversa.",
-        "Non valido per tariffe Basic (ove disponibile), tariffe Giovani e itinerari multitratta; non cumulabile con altre promozioni.",
-        "Controlla che lo sconto compaia prima di pagare.",
-        "Pagina ufficiale ITA verificata il 31 dicembre 2026: valida anche su Premium Economy e Business; escluse le destinazioni Maldive e Mauritius secondo i termini in pagina."
-      ],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=38058&awinaffid=2921903&campaign=&ued=https%3A%2F%2Fad.doubleclick.net%2Fddm%2Fclk%2F550736080%3B358964381%3Bq%3Fhttps%3A%2F%2Fwww.ita-airways.com%2Fit%2Fit%2Flocal-page%2Fspecial-deal-promo15.html%3Futm_source%3Dawin%26utm_medium%3Daffiliate%26utm_campaign%3DAlwaysOn_IT%26awc%3D%21%21%21awc%21%21%21",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/ita-airways-promo15.svg",
-      "image_alt": "ITA Airways PROMO15 -15%",
-      "source_label": "Newsletter Awin ITA Airways del 28 dicembre 2026 e pagina ufficiale ITA Airways verificata il 31 dicembre 2026",
-      "verified_at": "2026-12-31T13:08:00+01:00",
-      "inserted_at": "2026-12-28T19:11:52+01:00",
-      "featured": true
-    },
     {
       "starts_at": null,
       "expires_at": null,
@@ -305,8 +240,8 @@
       "affiliate_url": "https://expedia.stay22.com/orizzontiviaggi/-g3qmbXoky",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
       "image_alt": "Expedia",
-      "source_label": "Pagina ufficiale Expedia One Key",
-      "verified_at": "2026-12-28T13:05:00+01:00",
+      "source_label": "Pagina ufficiale Expedia One Key verificata il 1° gennaio 2027",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-24T13:39:33+01:00",
       "featured": false
     },
@@ -342,52 +277,6 @@
       "verified_at": "2026-12-24T14:02:00+01:00",
       "inserted_at": "2026-12-24T14:08:00+01:00",
       "featured": true
-    },
-    {
-      "id": "yesim-welcome-xmas",
-      "partner": "Yesim",
-      "category": "eSIM",
-      "title": "15% sul primo acquisto e codici di dicembre",
-      "description": "Codici Yesim per il primo acquisto e per i piani globali selezionati nel periodo natalizio.",
-      "discount_label": "Fino a -15%",
-      "codes": [
-        {
-          "code": "WELCOMETOYESIM",
-          "label": "15% primo acquisto",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        },
-        {
-          "code": "XMAS5",
-          "label": "5% piani globali selezionati",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        },
-        {
-          "code": "GLOBALDEC15",
-          "label": "15% se la promo natalizia non è disponibile nel tuo Paese",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2026-12-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
-      "terms": [
-        "WELCOMETOYESIM è indicato da Yesim per il primo acquisto eSIM con sconto del 15%.",
-        "XMAS5 vale su piani globali selezionati dal 1 al 31 dicembre.",
-        "GLOBALDEC15 è l’alternativa indicata da Yesim dove la promozione natalizia non è disponibile per restrizioni normative/operative.",
-        "Verifica sempre lo sconto nel carrello prima di pagare."
-      ],
-      "affiliate_url": "https://yesim.tpx.lt/mjwi5IVB",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/yesim.svg",
-      "image_alt": "Yesim",
-      "source_label": "Pagine ufficiali Yesim verificate il 24 dicembre 2026",
-      "verified_at": "2026-12-24T14:02:00+01:00",
-      "inserted_at": "2026-12-24T14:08:00+01:00",
-      "featured": false
     },
     {
       "id": "getyourguide-orizzontiviaggi5",
@@ -426,16 +315,10 @@
       "id": "lastminute-app20-app15",
       "partner": "lastminute.com",
       "category": "Volo + hotel",
-      "title": "20 € su Volo + Hotel e 15 € sui voli in app",
-      "description": "Codici pubblici lastminute.com mostrati nella pagina ufficiale dell’app: APP20 per Volo + Hotel e APP15 per i voli.",
-      "discount_label": "-20 € / -15 €",
+      "title": "15 € sui voli in app con APP15",
+      "description": "Codice pubblico lastminute.com per i voli prenotati in app: APP15.",
+      "discount_label": "-15 €",
       "codes": [
-        {
-          "code": "APP20",
-          "label": "20 € su Volo + Hotel in app",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        },
         {
           "code": "APP15",
           "label": "15 € sui voli in app",
@@ -445,14 +328,14 @@
       ],
       "starts_at": null,
       "expires_at": null,
-      "min_spend": "250 € per APP20; 100 € per APP15",
+      "min_spend": "100 € per APP15",
       "booking_period": null,
       "travel_period": null,
       "terms": [
         "Solo prenotazioni in app lastminute.com, inserendo il codice prima di completare la prenotazione.",
-        "APP20: 20 € su pacchetto Volo + Hotel, spesa minima 250 €, valido fino al 31/12/2026 alle 23:59, una volta sola.",
         "APP15: 15 € su voli in app, spesa minima 100 €, una volta sola; i termini ufficiali indicano validità fino al 31/12/2030.",
-        "Non cumulabili con altri voucher/promozioni, cashback o gift card."
+        "Non cumulabile con altri voucher/promozioni, cashback o gift card.",
+        "APP20 (20 € su Volo + Hotel) è scaduto il 31 dicembre 2026 e non è più mostrato."
       ],
       "affiliate_url": "https://www.awin1.com/cread.php?s=4833546&v=12374&q=332324&r=2921903",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/lastminute.svg",
@@ -473,18 +356,19 @@
       "starts_at": null,
       "expires_at": null,
       "min_spend": null,
-      "booking_period": "Prenota entro il 7 gennaio 2027",
+      "booking_period": "Fine Anno: prenota entro il 7 gennaio 2027; Inizio 2027: scadenza di prenotazione non dichiarata nella pagina verificata il 1° gennaio 2027",
       "travel_period": "Fine anno: soggiorni 1° ottobre 2026 – 7 gennaio 2027; Inizio 2027: soggiorni 1° gennaio – 1° aprile 2027",
       "terms": [
         "Nessun codice: accedi con il tuo account Booking.com per vedere prezzi Genius e offerte riservate.",
-        "Offerta di Fine Anno e Offerte di Inizio 2027: risparmia il 15% o più sulle strutture aderenti, prenotazione entro il 7 gennaio 2027.",
+        "Offerta di Fine Anno: risparmia il 15% o più sulle strutture aderenti, prenotazione entro il 7 gennaio 2027, soggiorni fino al 7 gennaio 2027.",
+        "Offerte di Inizio 2027: risparmia il 15% o più sulle strutture aderenti per soggiorni dal 1° gennaio al 1° aprile 2027; scadenza di prenotazione non dichiarata nella pagina verificata il 1° gennaio 2027.",
         "Confronta sempre prezzo finale, tasse e condizioni di cancellazione prima di prenotare."
       ],
       "affiliate_url": "https://booking.stay22.com/orizzontiviaggi/FqMwYF801p",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/booking.svg",
       "image_alt": "Booking.com",
-      "source_label": "Pagine ufficiali offerte Booking.com verificate il 30 dicembre 2026",
-      "verified_at": "2026-12-31T13:08:00+01:00",
+      "source_label": "Pagine ufficiali offerte Booking.com verificate il 1° gennaio 2027",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:09:51+01:00",
       "featured": false
     },
@@ -492,38 +376,14 @@
       "id": "klook-codici-europa-2026",
       "partner": "Klook",
       "category": "Attrazioni",
-      "title": "Codici Klook Europa, trasporti, hotel ed eSIM",
-      "description": "Sconti su attrazioni europee selezionate, trasporti, treni, crociere selezionate, hotel in app ed eSIM Klook.",
-      "discount_label": "fino a -50%",
+      "title": "Codici Klook trasporti Europa e hotel in app",
+      "description": "Sconti su trasporti Europa/UK e sulla prima prenotazione hotel in app Klook.",
+      "discount_label": "-5%",
       "codes": [
-        {
-          "code": "EUATT5OFF1022",
-          "label": "Attrazioni Europa selezionate -5%",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        },
         {
           "code": "ALLEUMOB5",
           "label": "Trasporti Europa/UK -5%",
           "expires_at": "2027-01-08T23:59:59+01:00",
-          "starts_at": null
-        },
-        {
-          "code": "RAIL4ALL",
-          "label": "Biglietti treno -10%",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        },
-        {
-          "code": "KLKCRUISEDEC8",
-          "label": "Crociere selezionate -8%",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        },
-        {
-          "code": "KLOOKESIM99",
-          "label": "eSIM Klook -50%",
-          "expires_at": "2026-12-31T23:59:59+01:00",
           "starts_at": null
         },
         {
@@ -539,10 +399,10 @@
       "booking_period": null,
       "travel_period": null,
       "terms": [
-        "EUATT5OFF1022, RAIL4ALL, KLKCRUISEDEC8 e KLOOKESIM99 scadono il 31 dicembre 2026.",
         "ALLEUMOB5 va riscattato entro l’8 gennaio 2027 ed è valido 10 giorni dal riscatto.",
         "HOTELONAPP: 5% sulla prima prenotazione hotel in app; scadenza non dichiarata in modo utile nel pannello.",
-        "Valido solo sui prodotti selezionati indicati da Klook."
+        "Valido solo sui prodotti selezionati indicati da Klook.",
+        "I codici EUATT5OFF1022, RAIL4ALL, KLKCRUISEDEC8 e KLOOKESIM99 sono scaduti il 31 dicembre 2026."
       ],
       "affiliate_url": "https://affiliate.klook.com/redirect?aid=146975&aff_adid=1703301&k_site=https%3A%2F%2Fwww.klook.com%2F",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/klook.svg",
@@ -551,38 +411,6 @@
       "verified_at": "2026-12-29T13:10:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
       "featured": true
-    },
-    {
-      "id": "airhelp-travelpass-ahtp5-2026",
-      "partner": "AirHelp",
-      "category": "Assicurazioni e assistenza",
-      "title": "5% su TravelPass by AirHelp",
-      "description": "Sconto sui piani TravelPass Silver, Gold e Platinum.",
-      "discount_label": "-5%",
-      "codes": [
-        {
-          "code": "AHTP5",
-          "label": "TravelPass Silver, Gold e Platinum",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        }
-      ],
-      "starts_at": null,
-      "expires_at": "2026-12-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 31 dicembre 2026",
-      "travel_period": null,
-      "terms": [
-        "Valido sui piani TravelPass Silver, Gold e Platinum.",
-        "Controlla che lo sconto compaia prima di pagare."
-      ],
-      "affiliate_url": "https://www.airhelp.com/en-int/airhelp-plus/?a_aid=65cf6a0ed8e8a&a_cid=2dcd1d07&chan=link",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airhelp.svg",
-      "image_alt": "AirHelp",
-      "source_label": "Pannello affiliato AirHelp",
-      "verified_at": "2026-12-30T13:10:00+01:00",
-      "inserted_at": "2026-12-24T14:56:02+01:00",
-      "featured": false
     },
     {
       "id": "airhelp-travelpass-travelpayouts-2026",
@@ -606,7 +434,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airhelp.svg",
       "image_alt": "AirHelp",
       "source_label": "Pannello Travelpayouts verificato il 29 dicembre 2026",
-      "verified_at": "2026-12-31T13:08:00+01:00",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
       "featured": true
     },
@@ -689,7 +517,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
       "source_label": "Pannello CJ.com",
-      "verified_at": "2026-12-31T13:08:00+01:00",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
       "featured": true
     },
@@ -739,31 +567,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/trip.svg",
       "image_alt": "Trip.com",
       "source_label": "Pannello affiliato Trip.com",
-      "verified_at": "2026-12-30T13:10:00+01:00",
-      "inserted_at": "2026-12-24T14:56:02+01:00",
-      "featured": false
-    },
-    {
-      "id": "trip-swisspass-5-2026",
-      "partner": "Trip.com",
-      "category": "Trasporti",
-      "title": "5% sullo Swiss Travel Pass",
-      "description": "Sconto Trip.com sullo Swiss Travel Pass, senza codice.",
-      "discount_label": "-5%",
-      "codes": [],
-      "starts_at": null,
-      "expires_at": "2026-12-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 31 dicembre 2026",
-      "travel_period": null,
-      "terms": [
-        "Controlla che lo sconto compaia prima di pagare."
-      ],
-      "affiliate_url": "https://www.trip.com/t/2bUky7K9bV2",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/trip.svg",
-      "image_alt": "Trip.com",
-      "source_label": "Pannello affiliato Trip.com",
-      "verified_at": "2026-12-30T13:10:00+01:00",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
       "featured": false
     },
@@ -788,31 +592,6 @@
       "affiliate_url": "https://gigsky.tpx.lt/RlN6aDgw",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/gigsky.svg",
       "image_alt": "GigSky",
-      "source_label": "Pannello Travelpayouts",
-      "verified_at": "2026-12-24T14:55:00+01:00",
-      "inserted_at": "2026-12-24T14:56:02+01:00",
-      "featured": false
-    },
-    {
-      "id": "klook-year-end-2026",
-      "partner": "Klook",
-      "category": "Attrazioni",
-      "title": "Klook Year-End fino al 50%",
-      "description": "Saldi di fine anno Klook su esperienze selezionate.",
-      "discount_label": "fino a -50%",
-      "codes": [],
-      "starts_at": null,
-      "expires_at": "2026-12-31T23:59:59+01:00",
-      "min_spend": null,
-      "booking_period": "Entro il 31 dicembre 2026",
-      "travel_period": null,
-      "terms": [
-        "Valido su esperienze selezionate.",
-        "Alcuni codici nel foglio ufficiale hanno date diverse: controlla la pagina dell’offerta."
-      ],
-      "affiliate_url": "https://klook.tpx.lt/Ft37ExiI",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/klook.svg",
-      "image_alt": "Klook",
       "source_label": "Pannello Travelpayouts",
       "verified_at": "2026-12-24T14:55:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
@@ -942,6 +721,12 @@
           "expires_at": null,
           "starts_at": null,
           "affiliate_url": "https://holafly.sjv.io/c/7384739/3920145/24764"
+        },
+        {
+          "code": "HOLAXNYC7",
+          "label": "7% su qualsiasi destinazione, un solo utilizzo",
+          "expires_at": null,
+          "starts_at": null
         }
       ],
       "terms": [
@@ -949,21 +734,22 @@
         "Scadenza e spesa minima non dichiarate nelle pagine ufficiali verificate.",
         "Per gli Holafly Plans lo sconto si applica solo al primo ciclo di fatturazione, non ai rinnovi automatici.",
         "Il pannello non dichiara una percentuale fissa.",
-        "Controlla lo sconto applicato prima di pagare."
+        "Controlla lo sconto applicato prima di pagare.",
+        "HOLAXNYC7: 7% su qualsiasi destinazione secondo la newsletter Holafly del 31 dicembre 2026, valido per un solo utilizzo; scadenza non dichiarata nell’email."
       ],
       "featured": true,
-      "verified_at": "2026-12-24T15:00:00+01:00",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-24T15:00:54+01:00",
       "id": "holafly-codici",
       "partner": "Holafly",
       "category": "eSIM",
       "title": "Codici sconto Holafly",
       "description": "Tutti i codici Holafly attivi in un unico blocco, ognuno con la sua scadenza.",
-      "discount_label": "Codici",
+      "discount_label": "fino a -10%",
       "affiliate_url": "https://holafly.sjv.io/orizzontiviaggi",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/holafly.svg",
       "image_alt": "Holafly",
-      "source_label": "Pagine ufficiali Holafly"
+      "source_label": "Pagine ufficiali Holafly e newsletter Holafly del 31 dicembre 2026"
     },
     {
       "starts_at": null,
@@ -1018,45 +804,6 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/omio.svg",
       "image_alt": "Omio",
       "source_label": "Pagina ufficiale Omio offerte"
-    },
-    {
-      "starts_at": null,
-      "expires_at": null,
-      "min_spend": null,
-      "booking_period": null,
-      "travel_period": null,
-      "codes": [
-        {
-          "code": "NEWTOAIRALO15",
-          "label": "15% prima eSIM nuovi clienti",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        },
-        {
-          "code": "AIRALOESIM10",
-          "label": "10% clienti esistenti su eSIM da almeno 10 USD",
-          "expires_at": "2026-12-31T23:59:59+01:00",
-          "starts_at": null
-        }
-      ],
-      "terms": [
-        "NEWTOAIRALO15: 15% sulla prima eSIM per nuovi clienti, sconto massimo 100 USD, una volta per cliente.",
-        "AIRALOESIM10: 10% per clienti esistenti su eSIM da almeno 10 USD.",
-        "Non cumulabili con altre promozioni; verifica lo sconto al checkout."
-      ],
-      "featured": true,
-      "verified_at": "2026-12-29T13:10:00+01:00",
-      "inserted_at": "2026-12-24T15:00:54+01:00",
-      "id": "airalo-codici",
-      "partner": "Airalo",
-      "category": "eSIM",
-      "title": "Codici sconto Airalo",
-      "description": "Tutti i codici Airalo attivi in un unico blocco, ognuno con la sua scadenza.",
-      "discount_label": "fino a -15%",
-      "affiliate_url": "https://airalo.pxf.io/c/7384739/4118196/15608",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airalo.svg",
-      "image_alt": "Airalo",
-      "source_label": "Termini ufficiali Airalo Winter Promo 2026"
     },
     {
       "id": "tiqets-codici",
@@ -1174,14 +921,14 @@
       "travel_period": null,
       "terms": [
         "Il codice esatto non è mostrato nella scheda: il coupon va riscattato/applicato su Agoda seguendo il link.",
-        "Il 30 dicembre 2026 la pagina indicava ancora scadenza tra 3 giorni per entrambi i coupon hotel; data e ora esatte non dichiarate.",
+        "Il 1° gennaio 2027 la pagina indicava ancora scadenza tra 3 giorni per entrambi i coupon hotel; data e ora esatte non dichiarate.",
         "Verifica che lo sconto risulti nel prezzo finale prima di pagare."
       ],
       "affiliate_url": "https://www.jdoqocy.com/click-101771908-17400248",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
       "source_label": "Pagina ufficiale Agoda deals verificata il 30 dicembre 2026",
-      "verified_at": "2026-12-31T13:08:00+01:00",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-25T13:11:16+01:00",
       "featured": true
     },
@@ -1206,7 +953,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
       "image_alt": "Expedia",
       "source_label": "Pagina ufficiale Expedia verificata il 30 dicembre 2026",
-      "verified_at": "2026-12-31T13:08:00+01:00",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-29T13:15:48+01:00",
       "featured": false
     },
@@ -1231,7 +978,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
       "source_label": "Pagina ufficiale Agoda deals verificata il 31 dicembre 2026",
-      "verified_at": "2026-12-31T13:08:00+01:00",
+      "verified_at": "2027-01-01T13:08:00+01:00",
       "inserted_at": "2026-12-31T13:08:48+01:00",
       "featured": false
     }
