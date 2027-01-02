@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T13:08:00+01:00",
-  "verified_at": "2027-01-01T13:08:00+01:00",
+  "updated_at": "2027-01-02T13:08:00+01:00",
+  "verified_at": "2027-01-02T13:08:00+01:00",
   "promotions": [
     {
       "starts_at": null,
@@ -356,19 +356,19 @@
       "starts_at": null,
       "expires_at": null,
       "min_spend": null,
-      "booking_period": "Fine Anno: prenota entro il 7 gennaio 2027; Inizio 2027: scadenza di prenotazione non dichiarata nella pagina verificata il 1° gennaio 2027",
+      "booking_period": "Fine Anno: prenota entro il 7 gennaio 2027; Inizio 2027: scadenza di prenotazione non dichiarata nella pagina verificata il 2 gennaio 2027",
       "travel_period": "Fine anno: soggiorni 1° ottobre 2026 – 7 gennaio 2027; Inizio 2027: soggiorni 1° gennaio – 1° aprile 2027",
       "terms": [
         "Nessun codice: accedi con il tuo account Booking.com per vedere prezzi Genius e offerte riservate.",
         "Offerta di Fine Anno: risparmia il 15% o più sulle strutture aderenti, prenotazione entro il 7 gennaio 2027, soggiorni fino al 7 gennaio 2027.",
-        "Offerte di Inizio 2027: risparmia il 15% o più sulle strutture aderenti per soggiorni dal 1° gennaio al 1° aprile 2027; scadenza di prenotazione non dichiarata nella pagina verificata il 1° gennaio 2027.",
+        "Offerte di Inizio 2027: risparmia il 15% o più sulle strutture aderenti per soggiorni dal 1° gennaio al 1° aprile 2027; scadenza di prenotazione non dichiarata nella pagina verificata il 2 gennaio 2027.",
         "Confronta sempre prezzo finale, tasse e condizioni di cancellazione prima di prenotare."
       ],
       "affiliate_url": "https://booking.stay22.com/orizzontiviaggi/FqMwYF801p",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/booking.svg",
       "image_alt": "Booking.com",
-      "source_label": "Pagine ufficiali offerte Booking.com verificate il 1° gennaio 2027",
-      "verified_at": "2027-01-01T13:08:00+01:00",
+      "source_label": "Pagine ufficiali offerte Booking.com verificate il 2 gennaio 2027",
+      "verified_at": "2027-01-02T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:09:51+01:00",
       "featured": false
     },
@@ -433,8 +433,8 @@
       "affiliate_url": "https://airhelp.tpx.lt/hmCeT1iZ",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/airhelp.svg",
       "image_alt": "AirHelp",
-      "source_label": "Pannello Travelpayouts verificato il 29 dicembre 2026",
-      "verified_at": "2027-01-01T13:08:00+01:00",
+      "source_label": "Pannello Travelpayouts verificato il 2 gennaio 2027",
+      "verified_at": "2027-01-02T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
       "featured": true
     },
@@ -567,7 +567,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/trip.svg",
       "image_alt": "Trip.com",
       "source_label": "Pannello affiliato Trip.com",
-      "verified_at": "2027-01-01T13:08:00+01:00",
+      "verified_at": "2027-01-02T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
       "featured": false
     },
@@ -581,19 +581,19 @@
       "codes": [],
       "starts_at": null,
       "expires_at": "2027-02-28T23:59:59+01:00",
-      "min_spend": "4 USD",
+      "min_spend": "10 USD",
       "booking_period": "Entro il 28 febbraio 2027",
       "travel_period": null,
       "terms": [
         "Esclusi piani Inflight e North Sea.",
-        "Ordine minimo 4 USD o equivalente; massimo 1 ordine per utente.",
+        "Ordine minimo 10 USD o equivalente secondo il pannello Travelpayouts verificato il 2 gennaio 2027; massimo 1 ordine per utente.",
         "Segui il link per rivelare il codice."
       ],
       "affiliate_url": "https://gigsky.tpx.lt/RlN6aDgw",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/gigsky.svg",
       "image_alt": "GigSky",
-      "source_label": "Pannello Travelpayouts",
-      "verified_at": "2026-12-24T14:55:00+01:00",
+      "source_label": "Pannello Travelpayouts verificato il 2 gennaio 2027",
+      "verified_at": "2027-01-02T13:08:00+01:00",
       "inserted_at": "2026-12-24T14:56:02+01:00",
       "featured": false
     },
@@ -921,14 +921,14 @@
       "travel_period": null,
       "terms": [
         "Il codice esatto non è mostrato nella scheda: il coupon va riscattato/applicato su Agoda seguendo il link.",
-        "Il 1° gennaio 2027 la pagina indicava ancora scadenza tra 3 giorni per entrambi i coupon hotel; data e ora esatte non dichiarate.",
+        "Il 2 gennaio 2027 la pagina indicava ancora scadenza tra 3 giorni per entrambi i coupon hotel; data e ora esatte non dichiarate.",
         "Verifica che lo sconto risulti nel prezzo finale prima di pagare."
       ],
       "affiliate_url": "https://www.jdoqocy.com/click-101771908-17400248",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
-      "source_label": "Pagina ufficiale Agoda deals verificata il 30 dicembre 2026",
-      "verified_at": "2027-01-01T13:08:00+01:00",
+      "source_label": "Pagina ufficiale Agoda deals verificata il 2 gennaio 2027",
+      "verified_at": "2027-01-02T13:08:00+01:00",
       "inserted_at": "2026-12-25T13:11:16+01:00",
       "featured": true
     },
@@ -947,13 +947,13 @@
       "travel_period": "Weekend, su hotel selezionati",
       "terms": [
         "Nessun codice: verifica che lo sconto risulti nel prezzo finale prima di pagare.",
-        "Valido solo su hotel selezionati; scadenza non dichiarata nella pagina ufficiale verificata il 30 dicembre 2026."
+        "Valido solo su hotel selezionati; scadenza non dichiarata nella pagina ufficiale verificata il 2 gennaio 2027."
       ],
       "affiliate_url": "https://expedia.stay22.com/orizzontiviaggi/-g3qmbXoky",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/expedia.svg",
       "image_alt": "Expedia",
-      "source_label": "Pagina ufficiale Expedia verificata il 30 dicembre 2026",
-      "verified_at": "2027-01-01T13:08:00+01:00",
+      "source_label": "Pagina ufficiale Expedia verificata il 2 gennaio 2027",
+      "verified_at": "2027-01-02T13:08:00+01:00",
       "inserted_at": "2026-12-29T13:15:48+01:00",
       "featured": false
     },
@@ -962,23 +962,23 @@
       "partner": "Agoda",
       "category": "Hotel",
       "title": "Hotel selezionati fino al 30% in meno",
-      "description": "Sulla pagina offerte Agoda: hotel internazionali selezionati fino al 30% in meno, hotel locali fino al 25% e ribassi a tempo limitato fino al 15% su hotel selezionati, senza codice.",
+      "description": "Sulla pagina offerte Agoda: coupon hotel internazionali 30% fino a 80 € con spesa minima 203 €, coupon hotel locali 25% fino a 50 € con spesa minima 102 €, Weekend Deal 25% fino a 80 € con spesa minima 203 € e ribassi a tempo limitato 15% fino a 50 € con spesa minima 102 €, senza codice testuale pubblico.",
       "discount_label": "Fino a -30%",
       "codes": [],
       "starts_at": null,
       "expires_at": null,
-      "min_spend": null,
+      "min_spend": "102 € o 203 € secondo il coupon",
       "booking_period": null,
       "travel_period": null,
       "terms": [
-        "Non serve un codice: lo sconto riguarda solo gli hotel selezionati mostrati nella pagina offerte Agoda.",
-        "Scadenza non dichiarata nella pagina ufficiale verificata il 31 dicembre 2026; controlla il prezzo finale prima di prenotare."
+        "Non serve un codice testuale: i coupon vanno riscattati/applicati su Agoda seguendo il link, solo sugli hotel selezionati.",
+        "Scadenza non dichiarata nella pagina ufficiale verificata il 2 gennaio 2027; controlla il prezzo finale prima di prenotare."
       ],
       "affiliate_url": "https://www.jdoqocy.com/click-101771908-17400248",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzonti-viaggi-promozioni/main/immagini/agoda.svg",
       "image_alt": "Agoda",
-      "source_label": "Pagina ufficiale Agoda deals verificata il 31 dicembre 2026",
-      "verified_at": "2027-01-01T13:08:00+01:00",
+      "source_label": "Pagina ufficiale Agoda deals verificata il 2 gennaio 2027",
+      "verified_at": "2027-01-02T13:08:00+01:00",
       "inserted_at": "2026-12-31T13:08:48+01:00",
       "featured": false
     }
